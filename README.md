@@ -8,7 +8,7 @@ Can a solid torus sustain uniform interior strain under a single uniform eigenst
 
 ## Proposed result
 
-Let $\Omega$ be a nonempty bounded connected Lipschitz open set in $\mathbb R^3$. Assume it is invariant under every rotation about a line parallel to $e_3$. In an infinite homogeneous isotropic elastic medium with $\mu>0$ and $-1<\nu<1/2$, prescribe a single uniform eigenstress $\operatorname{diag}(k_1,k_1,k_3)$ with $k_1\ne k_3$. Set
+Let $\Omega$ be a nonempty bounded connected Lipschitz open set in $\mathbb R^3$. Assume it is invariant under every rotation about a line parallel to $e_3$. In an infinite homogeneous isotropic elastic medium with $\mu>0$ and $-1<\nu<1/2$, prescribe a single uniform eigenstress $\mathrm{diag}(k_1,k_1,k_3)$ with $k_1\ne k_3$. Set
 
 $$
 c=\frac{k_1(1-2\nu)}{k_3-k_1}.
