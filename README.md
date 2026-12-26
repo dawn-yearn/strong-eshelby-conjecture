@@ -1,0 +1,55 @@
+# The 3D strong Eshelby conjecture for axisymmetric inclusions
+
+**Candidate proof · Open for independent review · 26 December 2026**
+
+[Read the manuscript](AXISYMMETRIC_RIGIDITY.md) · [Review the critical steps](REVIEW.md) · [Inspect the symbolic checks](verification/torus_identity.py)
+
+Can a solid torus sustain uniform interior strain under a single uniform eigenstress aligned with its symmetry axis? This draft proposes a way to rule out that possibility. The argument would establish rigidity for **all loading ratios under an additional assumption of rotational symmetry**. The general three-dimensional conjecture remains open in this work.
+
+## Proposed result
+
+Let $\Omega$ be a nonempty bounded connected Lipschitz open set in $\mathbb R^3$. Assume it is invariant under every rotation about a line parallel to $e_3$. In an infinite homogeneous isotropic elastic medium with $\mu>0$ and $-1<\nu<1/2$, prescribe a single uniform eigenstress $\operatorname{diag}(k_1,k_1,k_3)$ with $k_1\ne k_3$. Set
+
+$$
+c=\frac{k_1(1-2\nu)}{k_3-k_1}.
+$$
+
+The proposed implication is that constant strain almost everywhere in $\Omega$ for the finite-energy solution forces $\Omega$ to be an open spheroid about that line, including the possibility of a ball. The proof allows any fixed real $c$. It does not assume that the body meets the axis.
+
+## Relation to prior work
+
+The notation follows [Siyuan Song's proof repository](https://github.com/ssong26/Eshelby_Conjecture). For the Lipschitz domains considered here, the two statements have different scopes.
+
+| Work | Shape hypothesis | Loading range | Verification |
+| --- | --- | --- | --- |
+| [Song, Theorem 1](https://github.com/ssong26/Eshelby_Conjecture/tree/c6d8fe7143453524e768932748250a127553aaf7) | No rotational symmetry required | $c\le -1$ or $c\ge 1/2$ | Published Lean formalization |
+| This draft | Rotational symmetry about a line parallel to the simple eigenstress direction | All real $c$ | AI-assisted derivation and internal checks, awaiting independent human review |
+
+The additional range addressed here is $-1<c<1/2$ under the stated symmetry. Even an affirmative result in this class would leave general shapes in that interval to be studied. See also [Physics Commons discussion #5268](https://github.com/OpenRSI-Foundation/physics-commons/issues/5268).
+
+## Where to start
+
+For the central contradiction, read [§8](AXISYMMETRIC_RIGIDITY.md#8-contradiction-by-comparison-of-two-points) first. It compares two points on one level of a harmonic field. A maximum principle orders their values for a second field, while a boundary expansion gives the reverse order.
+
+| Manuscript | Role in the argument |
+| --- | --- |
+| [§§1–3](AXISYMMETRIC_RIGIDITY.md#1-statement-and-reduction) | Reduce elasticity to two potential conditions, prove reflection and interval sections, and settle bodies meeting the axis. |
+| [§4](AXISYMMETRIC_RIGIDITY.md#4-a-connected-smooth-family-of-toroidal-obstacles) | Embed the remaining toroidal shapes in a connected obstacle family. |
+| [§§5–6](AXISYMMETRIC_RIGIDITY.md#5-ordering-on-the-exterior-levels) | Prove the proposed strict ordering by continuation from thin tori. This is the main analytical step. |
+| [§§7–8](AXISYMMETRIC_RIGIDITY.md#7-what-the-second-field-requires) | Derive the second field with matching boundary flux and obtain the contradiction. |
+
+## Reproduce the algebra
+
+The only computational dependency beyond Python is SymPy. The script was tested with Python 3.10.20 and SymPy 1.14.0. From the repository root run
+
+```sh
+python -B verification/torus_identity.py
+```
+
+The script checks six differential identities in §5 by eliminating derivatives of the obstacle gap. Each line should end in `True`. The analytical arguments about regularity, signs and limits require separate review.
+
+## Collaboration and AI disclosure
+
+AI systems contributed substantially to the mathematical derivations, drafting, cross-checks and verification code. No independent human validation or formal proof is claimed for this draft.
+
+We welcome corrections, related references and attempts to extend the result. If you find a gap, please open an issue identifying the section, the exact inference and the missing hypothesis or counterexample. The [review notes](REVIEW.md) give short, focused questions for readers who want to check one part of the argument. Please include the revision you reviewed so others can build on your work.
