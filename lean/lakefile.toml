@@ -18,3 +18,8 @@ rev = "004f152d90463b6fc9932b7edadf3b8eefdae588"
 
 [[lean_lib]]
 name = "EshelbyFormal"
+
+[[lean_lib]]
+name = "SongReference"
+srcDir = "vendor/song"
+roots = ["Base", "Contact", "Convolve", "Derivatives", "EndToEnd", "Exist", "Harmonic", "Integrated", "InteriorAffine", "John", "KernelBridge", "Kernels", "Lines", "MainTheorem", "PoleFix", "Pull", "Rigidity", "RotatedEllipsoid", "Sep", "Uniqueness", "Volume", "WeakConstantStrain"]

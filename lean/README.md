@@ -1,58 +1,39 @@
 # Lean formalization workbench (partial)
 
-This project accompanies the 26 December 2026 axisymmetric Eshelby candidate.
-It does **not** establish the main theorem. The statements in the initial
-modules are deliberately limited to explicit real-algebra identities and a
-material-parameter interface. Check the CI result for the exact revision
-before describing any statement as machine verified.
+This workbench accompanies the [axisymmetric Eshelby candidate](../AXISYMMETRIC_RIGIDITY.md). Its current checkpoint contains **38 proved workbench lemmas**, including a wrapper around Song's existing outer-range theorem. It does **not** establish the full all-loading axisymmetric rigidity theorem. [Goal.lean](EshelbyFormal/Goal.lean) defines the exact target proposition but does not prove it.
+
+The checkpoint was built successfully with Lean/Mathlib v4.36.0 (18,475 build jobs). All 38 audited declarations depend only on the standard axioms `propext`, `Classical.choice` and `Quot.sound`; see [AXIOM_AUDIT.txt](AXIOM_AUDIT.txt). Check the CI run for the exact published revision before relying on its machine verification.
+
+## Coverage
+
+| Module | Audited declarations | Coverage |
+| --- | ---: | --- |
+| Material | 3 | Lamé parameters and loading convention |
+| JetAlgebra | 7 | Finite-jet identities and dimension-lift coefficient |
+| Reduction | 4 | Weak equilibrium to affine Kelvin and scalar-potential combination; derivative algebra |
+| VerticalSections | 7 | Interval and monotonicity lemmas; signed energy components |
+| Geometry | 3 | Logarithmic coefficient, determinant and radial correction |
+| ExteriorEquations | 6 | Differential identities conditional on the specified jet relations |
+| TwoPointComparison | 6 | Constrained multiplier, trace contradiction and local cubic comparison |
+| RegularOpen | 1 | Cartesian Lipschitz graph implies regular openness |
+| OuterRange | 1 | Wrapper of **Song's** existing outer-range ellipsoid theorem, not a new rigidity result |
+| **Total** | **38** | **Partial only** |
+
+The mathematical hypotheses of these declarations are explicit. Physical field regularity, the connection between the jets and the PDE, geometric comparison, dimension lifting, and the full constrained maximum argument still require formalization. In particular, §§4–6 require obstacle regularity, free-boundary regularity, boundary Harnack estimates and high-order convergence up to moving boundaries. The compatible [PDEAtlas revision](https://github.com/lean-dojo/PDEAtlas/tree/c11d50e04cce483dad4da0d43d70e4bbec6150da) offers maximum principles, Hopf and obstacle H2 results but does not yet supply the whole regularity chain required here.
 
 ## Reproduce
 
-Install Elan from the official Lean project, then from this directory run:
+Install Elan; from this directory run:
 
 ```sh
-lake update
 lake exe cache get
-lake build
-lake env lean EshelbyFormal/Material.lean
-lake env lean EshelbyFormal/JetAlgebra.lean
+lake build EshelbyFormal
 ```
 
-Lean and Mathlib are fixed to v4.36.0. LeanSolid is pinned to
-[004f152d](https://github.com/AI4Solid/LeanSolid/tree/004f152d90463b6fc9932b7edadf3b8eefdae588),
-the revision used in [Song's formalization](https://github.com/ssong26/Eshelby_Conjecture).
-The LeanSolid material definitions are imported rather than duplicated.
-The initial code is original to this workbench; it does not copy Song's proof.
+The manifest pins Lean/Mathlib v4.36.0 and [LeanSolid 004f152d](https://github.com/AI4Solid/LeanSolid/tree/004f152d90463b6fc9932b7edadf3b8eefdae588). GitHub Actions builds the workbench and audits the 38 named declarations against the standard axiom whitelist.
 
-## Coverage and next steps
+## Attribution
 
-| Candidate proof | Status in this initial workbench |
-| --- | --- |
-| §1 Lamé admissibility, parameter convention | Explicit Lean statements and proofs in Material.lean |
-| §1 whole-space equilibrium, Fourier/kernel representation, potential reduction | Not formalized here; relevant LeanSolid modules and Song's code are precedents |
-| §2 vertical rigidity on Lipschitz inclusions | Open formalization obligation |
-| §3 Newtonian characterization and axis-disjoint logarithmic term | Open formalization obligation |
-| §4 obstacle family, free-boundary regularity and convergence | Open formalization obligation |
-| §5 first-order g_X and Q identities, drift e and B, product-rule transformation to F, origin value | Explicit finite-jet proofs in JetAlgebra.lean |
-| §5 remaining second-order equations, sign and continuation | Open formalization obligation |
-| §6 thin-ring estimates and uniformity | Open formalization obligation |
-| §7 algebraic coefficient in dimension lift | Explicit polynomial identity only; kernel representation and boundary jumps remain open |
-| §8 two-point comparison and boundary contradiction | Open formalization obligation |
-| All-c axisymmetric rigidity theorem | **Not machine-verified** |
+The directory [vendor/song](vendor/song) preserves the 22 Lean source modules from [Siyuan Song's v1.0.2 release](https://github.com/ssong26/Eshelby_Conjecture/tree/c6d8fe7143453524e768932748250a127553aaf7) under its original [Apache-2.0 license](vendor/song/LICENSE). The inherited results are not claimed as original work; the count above counts only workbench declarations, including the explicitly identified reuse wrapper. See Song's [original repository](https://github.com/ssong26/Eshelby_Conjecture) for the paper and proof.
 
-The algebraic lemmas assume the listed jet relations; establishing those relations
-from the correct differentiability and PDE hypotheses in the physical domain is
-a separate formalization task. The original SymPy checks remain independent
-computational evidence, not kernel proofs.
-
-## Research handoff
-
-Continue from the public manuscript and REVIEW.md, maintain a theorem-to-section
-coverage map, use existing LeanSolid definitions where the hypotheses match,
-and audit every theorem with `#print axioms`. Only the standard Lean axioms
-`propext`, `Classical.choice`, and `Quot.sound` are permitted. Do not add
-placeholder proofs or assumptions equivalent to the conjecture, and do not
-claim unverified analytic steps are formalized. The strongest immediate target
-is the exterior jet algebra in §5 followed by the dimension-lift comparison
-in §§7–8. The hard free-boundary and thin-torus uniformity lemmas deserve
-independent mathematical review before any final end-to-end claim.
+Continue by discharging the outstanding analytical hypotheses, not by adding axioms or placeholder proofs. AI was used extensively in deriving and formalizing these results. The candidate main theorem still awaits independent human review and full machine verification.

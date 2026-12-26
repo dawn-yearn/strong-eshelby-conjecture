@@ -1,4 +1,11 @@
-module
+import EshelbyFormal.Material
+import EshelbyFormal.JetAlgebra
+import EshelbyFormal.Goal
+import EshelbyFormal.Reduction
+import EshelbyFormal.VerticalSections
+import EshelbyFormal.ExteriorEquations
+import EshelbyFormal.TwoPointComparison
+import EshelbyFormal.Geometry
 
-public import EshelbyFormal.Material
-public import EshelbyFormal.JetAlgebra
+import EshelbyFormal.RegularOpen
+import EshelbyFormal.OuterRange

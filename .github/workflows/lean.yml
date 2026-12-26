@@ -16,30 +16,39 @@ permissions:
 jobs:
   verify:
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
       - uses: leanprover/lean-action@841eaf6e2f0625d0822542fb7d8c2ebde453927c
         with:
           lake-package-directory: lean
           use-mathlib-cache: "true"
-          build: "true"
+          build: "false"
           test: "false"
           lint: "false"
-      - name: Audit theorem axioms
+      - name: Build and audit partial declarations
         working-directory: lean
         run: |
           set -euo pipefail
-          lake env lean EshelbyFormal/Material.lean | tee material-axioms.txt
-          lake env lean EshelbyFormal/JetAlgebra.lean | tee jet-axioms.txt
+          lake build EshelbyFormal 2>&1 | tee build-audit.log
           python - <<'PY'
           import pathlib, re
           allowed = {"propext", "Classical.choice", "Quot.sound"}
-          data = "\n".join(pathlib.Path(p).read_text() for p in ("material-axioms.txt","jet-axioms.txt"))
-          entries = re.findall(r"depends on axioms:\s*\[([^\]]*)\]", data)
-          empty = re.findall(r"does not depend on any axioms", data)
-          assert len(entries) + len(empty) == 10, data
-          for entry in entries:
-              assert set(x.strip() for x in entry.split(",") if x.strip()) <= allowed, entry
-          print("Axiom audit passed for 10 declared partial lemmas.")
+          expected = {}
+          for line in pathlib.Path("AXIOM_AUDIT.txt").read_text().splitlines():
+              if line.strip():
+                  key, value = line.split(":", 1)
+                  expected[key] = {x.strip() for x in value.split(",") if x.strip()}
+          assert len(expected) == 38
+          data = pathlib.Path("build-audit.log").read_text()
+          entries = {}
+          for name, entry in re.findall(r"'(EshelbyFormal\.[^']+)' depends on axioms:\s*\[([^\]]*)\]", data):
+              entries[name] = {x.strip() for x in entry.split(",") if x.strip()}
+          for name in re.findall(r"'(EshelbyFormal\.[^']+)' does not depend on any axioms", data):
+              entries[name] = set()
+          assert entries.keys() == expected.keys(), (expected.keys()-entries.keys(), entries.keys()-expected.keys())
+          for name, axioms in entries.items():
+              assert axioms <= allowed, (name, axioms)
+              assert axioms == expected[name], (name, axioms, expected[name])
+          print(f"Axiom audit passed for {len(entries)} named partial declarations; main theorem not claimed.")
           PY

@@ -48,8 +48,14 @@ python -B verification/torus_identity.py
 
 The script checks six differential identities in §5 by eliminating derivatives of the obstacle gap. Each line should end in `True`. The analytical arguments about regularity, signs and limits require separate review.
 
+## Partial Lean verification
+
+[Lean workbench](lean/) · [Axiom audit](lean/AXIOM_AUDIT.txt) · [CI](https://github.com/dawn-yearn/strong-eshelby-conjecture/actions/workflows/lean.yml)
+
+The current workbench includes **38 proved Lean declarations** (including a wrapper of Song's existing outer-range result), and a precise definition of the target proposition. The all-loading axisymmetric theorem is not yet proved in Lean. The difficult obstacle/free-boundary regularity and boundary convergence steps remain open formalization obligations.
+
 ## Collaboration and AI disclosure
 
-AI systems contributed substantially to the mathematical derivations, drafting, cross-checks and verification code. No independent human validation or formal proof is claimed for this draft.
+AI systems contributed substantially to the mathematical derivations, drafting, cross-checks and verification code. No independent human validation or end-to-end formal proof is claimed for this draft.
 
 We welcome corrections, related references and attempts to extend the result. If you find a gap, please open an issue identifying the section, the exact inference and the missing hypothesis or counterexample. The [review notes](REVIEW.md) give short, focused questions for readers who want to check one part of the argument. Please include the revision you reviewed so others can build on your work.
