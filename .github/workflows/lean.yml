@@ -1,0 +1,45 @@
+name: Lean partial formalization
+on:
+  push:
+    paths:
+      - 'lean/**'
+      - '.github/workflows/lean.yml'
+  pull_request:
+    paths:
+      - 'lean/**'
+      - '.github/workflows/lean.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: leanprover/lean-action@841eaf6e2f0625d0822542fb7d8c2ebde453927c
+        with:
+          lake-package-directory: lean
+          use-mathlib-cache: "true"
+          build: "true"
+          test: "false"
+          lint: "false"
+      - name: Audit theorem axioms
+        working-directory: lean
+        run: |
+          set -euo pipefail
+          lake env lean EshelbyFormal/Material.lean | tee material-axioms.txt
+          lake env lean EshelbyFormal/JetAlgebra.lean | tee jet-axioms.txt
+          python - <<'PY'
+          import pathlib, re
+          allowed = {"propext", "Classical.choice", "Quot.sound"}
+          data = "\n".join(pathlib.Path(p).read_text() for p in ("material-axioms.txt","jet-axioms.txt"))
+          entries = re.findall(r"depends on axioms:\s*\[([^\]]*)\]", data)
+          empty = re.findall(r"does not depend on any axioms", data)
+          assert len(entries) + len(empty) == 10, data
+          for entry in entries:
+              assert set(x.strip() for x in entry.split(",") if x.strip()) <= allowed, entry
+          print("Axiom audit passed for 10 declared partial lemmas.")
+          PY
