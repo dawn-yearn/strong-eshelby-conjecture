@@ -1,2 +1,4 @@
-import EshelbyFormal.Material
-import EshelbyFormal.JetAlgebra
+module
+
+public import EshelbyFormal.Material
+public import EshelbyFormal.JetAlgebra
