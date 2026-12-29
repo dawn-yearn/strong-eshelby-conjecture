@@ -1,4 +1,14 @@
-# The 3D strong Eshelby conjecture for axisymmetric inclusions
+# The Three-Dimensional Strong Eshelby Conjecture
+
+**Open research notes · single-loading rigidity · general 3D problem remains open**
+
+This repository collects selected AI-assisted mathematical investigations and finite numerical experiments on the repeated-eigenvalue case of the three-dimensional strong Eshelby conjecture. It aims to make promising ideas, conditional results and documented obstacles available to other researchers, so that independent work need not repeat the same exploratory calculations.
+
+[Research progress and source notes](RESEARCH_PROGRESS.md) · [Axisymmetric candidate manuscript](AXISYMMETRIC_RIGIDITY.md) · [Partial Lean verification](lean/)
+
+The notes below are research in progress, not a claim that the general conjecture has been solved. We welcome independent checks, corrections and collaboration through GitHub issues or the maintainer's contact information.
+
+## Axisymmetric candidate (26 December 2026)
 
 **Candidate proof · Open for independent review · 26 December 2026**
 
@@ -6,7 +16,7 @@
 
 Can a solid torus sustain uniform interior strain under a single uniform eigenstress aligned with its symmetry axis? This draft proposes a way to rule out that possibility. The argument would establish rigidity for **all loading ratios under an additional assumption of rotational symmetry**. The general three-dimensional conjecture remains open in this work.
 
-## Proposed result
+### Proposed result
 
 Let $\Omega$ be a nonempty bounded connected Lipschitz open set in $\mathbb R^3$. Assume it is invariant under every rotation about a line parallel to $e_3$. In an infinite homogeneous isotropic elastic medium with $\mu>0$ and $-1<\nu<1/2$, prescribe a single uniform eigenstress $\mathrm{diag}(k_1,k_1,k_3)$ with $k_1\ne k_3$. Set
 
@@ -16,7 +26,7 @@ $$
 
 The proposed implication is that constant strain almost everywhere in $\Omega$ for the finite-energy solution forces $\Omega$ to be an open spheroid about that line, including the possibility of a ball. The proof allows any fixed real $c$. It does not assume that the body meets the axis.
 
-## Relation to prior work
+### Relation to prior work
 
 The notation follows [Siyuan Song's proof repository](https://github.com/ssong26/Eshelby_Conjecture). For the Lipschitz domains considered here, the two statements have different scopes.
 
@@ -27,7 +37,7 @@ The notation follows [Siyuan Song's proof repository](https://github.com/ssong26
 
 The additional range addressed here is $-1<c<1/2$ under the stated symmetry. Even an affirmative result in this class would leave general shapes in that interval to be studied. See also [Physics Commons discussion #5268](https://github.com/OpenRSI-Foundation/physics-commons/issues/5268).
 
-## Where to start
+### Where to start
 
 For the central contradiction, read [§8](AXISYMMETRIC_RIGIDITY.md#8-contradiction-by-comparison-of-two-points) first. It compares two points on one level of a harmonic field. A maximum principle orders their values for a second field, while a boundary expansion gives the reverse order.
 
@@ -38,7 +48,7 @@ For the central contradiction, read [§8](AXISYMMETRIC_RIGIDITY.md#8-contradicti
 | [§§5–6](AXISYMMETRIC_RIGIDITY.md#5-ordering-on-the-exterior-levels) | Prove the proposed strict ordering by continuation from thin tori. This is the main analytical step. |
 | [§§7–8](AXISYMMETRIC_RIGIDITY.md#7-what-the-second-field-requires) | Derive the second field with matching boundary flux and obtain the contradiction. |
 
-## Reproduce the algebra
+### Reproduce the algebra
 
 The only computational dependency beyond Python is SymPy. The script was tested with Python 3.10.20 and SymPy 1.14.0. From the repository root run
 
@@ -48,13 +58,13 @@ python -B verification/torus_identity.py
 
 The script checks six differential identities in §5 by eliminating derivatives of the obstacle gap. Each line should end in `True`. The analytical arguments about regularity, signs and limits require separate review.
 
-## Partial Lean verification
+### Partial Lean verification
 
 [Lean workbench](lean/) · [Axiom audit](lean/AXIOM_AUDIT.txt) · [CI](https://github.com/dawn-yearn/strong-eshelby-conjecture/actions/workflows/lean.yml)
 
 The current workbench includes **38 proved Lean declarations** (including a wrapper of Song's existing outer-range result), and a precise definition of the target proposition. The all-loading axisymmetric theorem is not yet proved in Lean. The difficult obstacle/free-boundary regularity and boundary convergence steps remain open formalization obligations.
 
-## Collaboration and AI disclosure
+### Collaboration and AI disclosure
 
 AI systems contributed substantially to the mathematical derivations, drafting, cross-checks and verification code. No independent human validation or end-to-end formal proof is claimed for this draft.
 

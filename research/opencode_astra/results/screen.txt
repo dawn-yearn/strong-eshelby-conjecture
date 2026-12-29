@@ -1,0 +1,8 @@
+src/check_screen.py; QQ and QQ(sqrt(10)); exact polynomial remainders
+PASS divergence, Fourier trace, both angular fits, rank-one splitting
+general determinant x4: 73476*z**2/15625 - 4572*z/625 + 72/25
+discriminant: -257904/390625
+S=10/9 - sqrt(10)/9
+U=1/3 - sqrt(10)/15; V=1/3 + 2*sqrt(10)/15
+p=-1/18 + sqrt(10)/18; A=-1/2 + sqrt(10)/6; lambda=2
+PASS both double roots and the dual identity for symbolic s,A,p
