@@ -1,4 +1,14 @@
-# Research progress — 29 December 2026
+# Research progress
+
+## 30 December · Cutoff at 14:45 UTC
+
+[Theorem A](submission/README.md) assumes a global reflected polynomial squared height with regular rim. The argument treats large root multiplicities by continuing a pressure period. The [internal review](submission/research/20261230_periodcheck/REVIEW.md) is part of the proof. The shorter two-mark generalization remains outside this release.
+
+[Obstruction B](submission/research/20261230_principal/annular_gap.md) holds at each fixed positive aspect parameter for sufficiently large ring radius. This is a strict first-field sign obstruction. A separate small-vertical-response argument in smooth aligned geometry on compact positive loading strips remains under dependency review and is excluded from the claims below.
+
+[References and distinctions](submission/REFERENCES.md)
+
+## Earlier snapshot · 29 December 2026
 
 **The general three-dimensional strong Eshelby conjecture remains open.** This is a curated snapshot of AI-assisted work, rather than a complete manuscript or an exhaustive research log. Its purpose is to share useful ideas, evidence and obstacles so researchers can avoid repeating work, independently audit the arguments, and build on or correct them.
 

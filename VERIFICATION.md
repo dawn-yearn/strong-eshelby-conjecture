@@ -1,4 +1,12 @@
-# Public snapshot checks — 29 December 2026
+# Public snapshot checks
+
+## 30 December · New partial results
+
+[Replay instructions](submission/log.md) · [Output](submission/check_output.txt) · [Annular sign review](submission/research/20261230_roots/ANNULAR_AUDIT.md)
+
+The exact regression output reproduced on Python 3.10.20 with SymPy 1.14.0. The finite checks do not establish a statement in all degrees. Neither new theorem has a Lean proof here. Earlier Lean counts concern the previous snapshot only.
+
+## Earlier checks · 29 December 2026
 
 These checks were rerun against the selected public files before release. They are restricted algebraic/symbolic and finite numerical diagnostics, not an independent proof of the conjecture.
 

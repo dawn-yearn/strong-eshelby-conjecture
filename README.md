@@ -1,5 +1,13 @@
 # The Three-Dimensional Strong Eshelby Conjecture
 
+## 30 December 2026 · Two partial results for review
+
+Danyang Zhang · Southeast University · v0.2.0
+
+[Polynomial squared-height rigidity and an annular obstruction](submission/README.md) · [Comparison with earlier results](submission/REFERENCES.md) · [Reproduction](submission/log.md)
+
+For one regular bounded component of a polynomial squared height, the proposed proof covers every finite degree and loading ratio. A separate family of exact first-law tori violates a proposed energy sign. The second law on these tori is unproved. Neither result resolves the unrestricted problem. Only the new submission directory carries the licenses specified there.
+
 **Open research notes · single-loading rigidity · general 3D problem remains open**
 
 This repository collects selected AI-assisted mathematical investigations and finite numerical experiments on the repeated-eigenvalue case of the three-dimensional strong Eshelby conjecture. It aims to make promising ideas, conditional results and documented obstacles available to other researchers, so that independent work need not repeat the same exploratory calculations.

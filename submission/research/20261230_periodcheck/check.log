@@ -1,0 +1,5 @@
+sympy 1.14.0
+d=4  ord(R,W,Q,N,N_corr)=(0, 198, 198, 200, 298)  log order -96 -> 2
+d=5  ord(R,W,Q,N,Lie numerator)=(0, 200, 200, 0, 400)  log order -97 -> 103
+d=8  ord(R,W,Q,N,Lie numerator)=(0, 102, 102, 0, 204)  log order -15 -> 87
+d=4..300, second directions [(5, 2), (8, 3)] and exceptional exponents [(4, Fraction(2, 3)), (4, Fraction(3, 4)), (5, Fraction(4, 5))]
