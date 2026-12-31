@@ -1,0 +1,11 @@
+python 3.10.20 sympy 1.14.0
+script-sha256 62512398f60fc5d2d6872682618efdefb6b6a1db45cda0ce21f830c42921529f
+bulk column (tau>0) {a: tau, b: -(tau - 1)/tau, d: tau}
+physical coefficient {a0: 1, a1: -2}
+all-time diagonal cancellation {a0: -1, a1: beta, g0: 1, g1: -4*beta, g2: beta**2}
+uniform inertia roots [7 - 4*sqrt(3), 4*sqrt(3) + 7]
+endpoint obstruction -4*(Lambda*alpha**2 - 2*Lambda*alpha + Lambda - alpha**2 + 4*alpha - 4)
+outward clock active derivative checked
+moving multiplier derivative and two remainders {A0: 2, A1: 1, A2: 1}
+obstruction L=128, s=1, lower bound 260144641/34879536
+PASS

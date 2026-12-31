@@ -1,5 +1,9 @@
 # Research progress
 
+## 31 December 2026 — v0.3.0
+
+See the [current research index](releases/v0.3.0/RESEARCH_PROGRESS.md), [precise hypotheses and status table](releases/v0.3.0/README.md), and [open review questions](releases/v0.3.0/REVIEW_QUESTIONS.md). This snapshot adds a candidate arbitrary-tilt trace criterion and zero-parameter field matching, with their dependencies, retained failed approaches and empirical numerical comparisons. The older snapshots below are retained unchanged.
+
 ## 30 December · Cutoff at 14:45 UTC
 
 [Theorem A](submission/README.md) assumes a global reflected polynomial squared height with regular rim. The argument treats large root multiplicities by continuing a pressure period. The [internal review](submission/research/20261230_periodcheck/REVIEW.md) is part of the proof. The shorter two-mark generalization remains outside this release.

@@ -1,5 +1,26 @@
 # The Three-Dimensional Strong Eshelby Conjecture
 
+## 31 December 2026 — Open research snapshot v0.3.0
+
+Danyang Zhang · Southeast University
+
+**[Read v0.3.0](releases/v0.3.0/README.md)** · [Research progress](releases/v0.3.0/RESEARCH_PROGRESS.md) · [Review questions](releases/v0.3.0/REVIEW_QUESTIONS.md) · [Numerical and symbolic material](releases/v0.3.0/numerics/README.md) · [AI contribution and verification limits](releases/v0.3.0/AI_DISCLOSURE.md)
+
+The snapshot contains mathematical arguments, conditional results, exact
+obstructions to proposed tests, unsuccessful approaches, and reproducible
+checks. Its two main candidate directions are a second-moment sufficient
+criterion for rigidity without an alignment assumption at \(c\le0\), and
+field matching at \(c=0\) with uniform volume isolation for nonpositive
+parameters. Both have analytic dependencies identified for independent
+review. It distinguishes prior work by Song and Mortazavi, and retains
+negative results and numerical limitations so that readers can build on
+the research without repeating the same investigations.
+
+**The unrestricted conjecture remains open.** The candidate proofs are
+not externally refereed or end-to-end formally verified. Text in the v0.3.0
+directory is licensed CC BY 4.0; code there is Apache-2.0. Earlier releases
+are preserved with their respective licences.
+
 ## 30 December 2026 · Two partial results for review
 
 Danyang Zhang · Southeast University · v0.2.0
