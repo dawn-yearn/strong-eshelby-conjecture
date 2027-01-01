@@ -1,0 +1,7 @@
+transform 276 nodes 343 coefficients 1419
+formal 48 including odd transverse data, coefficients 136
+(3,) 3 2 36/11 16/7 32/35
+(3, 3) 3 0 360/187 3040/1001 642944/495495
+(3, 3, 3) 3 0 0 12288/19019 51163648/160044885
+(3, 3, 3, 3) 3 0 0 0 1114368/37182145
+PASS

@@ -1,5 +1,14 @@
 # The Three-Dimensional Strong Eshelby Conjecture
 
+## 1 January 2027 -- Exact computation and structural rigidity (v0.4.0)
+
+Danyang Zhang | Southeast University
+
+**[Read v0.4.0](releases/v0.4.0/README.md)** | [Research progress](releases/v0.4.0/RESEARCH_PROGRESS.md) | [Reproducibility](releases/v0.4.0/VERIFICATION.md) | [Open questions](releases/v0.4.0/REVIEW_QUESTIONS.md)
+
+The new snapshot includes an integer-certified octic inverse-radius rigidity theorem at fixed loading c=1/11, partial quartic/sextic shape extensions, an enlarged candidate active-inertia criterion, conditional exterior and boundary rigidity tests, exact formal all-order cancellations and a reproducible research workflow that uses obstructions to guide new computation. The ongoing high-order inverse-response experiment and a separate unrun signed-line-primitive covariance proposal are explicitly distinguished from proved claims. **The unrestricted conjecture remains open.** Text in the v0.4.0 directory is CC BY 4.0; code there is Apache-2.0.
+
+
 ## 31 December 2026 — Open research snapshot v0.3.0
 
 Danyang Zhang · Southeast University

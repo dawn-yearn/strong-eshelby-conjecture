@@ -1,0 +1,7 @@
+interrupt 21 nodes 2600 bytes
+bad prefix rejected frame boundary
+rejected altered result
+rejected unbound or corrupt checkpoint
+fresh = recovered = cached {'identity': 'da281e06c86fd87858dffe17c3a49c370484d0264df9c9d93ecfda720426156e', 'passed': True, 'files': {'rows.gz': '607cc0ebdc2121ec716fc1fce3fc4bd915969f96533d743d84c8a657395c22fc', 'result.json': '1b6ca5a63b74ea222a4ad99dd5d038735bc0ca9ea6f5660b69288c3dc390a79e'}, 'nodes': 240, 'max_order': 15, 'projections': 2096}
+{'type': 'family', 'r': 3, 'zonal': 1, 'modes': [3, 4], 'other': 2, 'tilt': 2, 'order': 15, 'law': 'fixed', 'retain': [3, 4]} 12.458 s 56.5 MiB 0.0134 s max gap rows 0.531 MiB bits 537 N 3247 projections 32653 kinds {'one_side+': 54, 'two_sided+': 902, 'zonal6_ellipsoid+': 14, 'zonal6_ellipsoid-': 45, 'zonal6_pure+': 14}
+{'type': 'family', 'r': 4, 'zonal': 4, 'order': 24, 'law': 'branch'} 29.941 s 66.6 MiB 0.0132 s max gap rows 0.725 MiB bits 1899 N 721 projections 12257 kinds {'one_side+': 16, 'two_sided+': 944, 'zonal6_ellipsoid+': 42, 'zonal6_pure+': 12}

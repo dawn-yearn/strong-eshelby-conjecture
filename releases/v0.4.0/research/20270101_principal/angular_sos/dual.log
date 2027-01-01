@@ -1,0 +1,21 @@
+columns, independent rows 1083 338
+inverse norm, relative error, residual (display only) 103.0111731130088 2.039917734372926e-11 4.863711999574126
+integer coordinate error bound 502
+strict 0 29
+strict 1 25
+strict 2 26
+strict 3 23
+strict 4 25
+strict 5 21
+strict 6 21
+strict 7 16
+strict 8 17
+strict 9 12
+strict 10 12
+strict 11 8
+strict 12 8
+strict 13 4
+strict 14 3
+strict 15 1
+strict 16 1
+verified

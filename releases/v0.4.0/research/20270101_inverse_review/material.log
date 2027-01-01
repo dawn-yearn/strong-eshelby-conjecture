@@ -1,0 +1,8 @@
+nonzero coefficients 242 point comparisons 1210
+residue signs [(-1, 66), (1, 270)]
+forbidden (2,3) path () 6922174464/119272595
+forbidden (2,3) path (4,) 318504960/13810511
+forbidden (2,3) path (7,) 15447490560/405526823
+forbidden (2,3) path (7, 4) 7166361600/234778687
+residues at -11 and -17 79626240/66079 -557383680/1834963
+PASS

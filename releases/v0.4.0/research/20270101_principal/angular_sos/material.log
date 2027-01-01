@@ -1,0 +1,56 @@
+load 0 mix 13/90
+N 8 vars 29 invariants 845 allowed 792 relations 324 projected ranks 34 284 Gram 3853 total side 219 compressed 206
+singular margin 0.05916263305320471 8.633986119965581e-15
+in ideal 0 diagonal monomials []
+projection norms 106.0620766686918 5.997709297434719e-14 range -2.839559573009651 2.166788127525815 178
+     0 residual 14.84 scale 14.35 primal [-5.863,4.474] rank 178 pure 196.6 dual [-3.84,1.167]
+     1 residual 9.295 scale 29.13 primal [-1.066,5.8] rank 171 pure 195.1 dual [-0.7584,2.496]
+     5 residual 1.17 scale 27.4 primal [-0.2117,7.026] rank 171 pure 195.8 dual [-0.1306,5.816]
+    10 residual 0.49 scale 28.79 primal [-0.1024,7.276] rank 154 pure 197.3 dual [-0.05723,5.724]
+    30 residual 0.1685 scale 31.34 primal [-0.03384,7.837] rank 150 pure 199.1 dual [-0.02059,6.286]
+   100 residual 0.05816 scale 35.58 primal [-0.01387,8.326] rank 137 pure 200.2 dual [-0.005423,8.661]
+   300 residual 0.02862 scale 42.5 primal [-0.009663,9.12] rank 106 pure 200.2 dual [-0.0008577,12.29]
+   500 residual 0.02275 scale 48.1 primal [-0.008637,9.767] rank 96 pure 200 dual [-0.0004443,15.26]
+  1000 residual 0.0193 scale 61.15 primal [-0.007841,11.47] rank 83 pure 200.3 dual [-0.0002225,22.05]
+load 1/11 mix 0
+N 8 vars 29 invariants 845 allowed 792 relations 324 projected ranks 35 283 Gram 3853 total side 219 compressed 206
+singular margin 0.059547000288143276 1.1772345780675715e-13
+in ideal 0 diagonal monomials []
+projection norms 105.72059250313075 5.014101088285121e-13 range -2.8686419966392225 2.1350447611604206 179
+     0 residual 14.89 scale 14.35 primal [-5.942,4.423] rank 179 pure 196.3 dual [-3.869,1.135]
+     1 residual 9.342 scale 29.2 primal [-1.127,5.732] rank 171 pure 194.6 dual [-0.7378,2.515]
+     5 residual 1.161 scale 27.59 primal [-0.1757,6.914] rank 163 pure 195 dual [-0.1214,6.083]
+    10 residual 0.5083 scale 28.9 primal [-0.09833,7.296] rank 153 pure 196.8 dual [-0.06306,5.979]
+    30 residual 0.1895 scale 31.46 primal [-0.04304,8.044] rank 159 pure 198.7 dual [-0.02398,5.047]
+   100 residual 0.05666 scale 35.42 primal [-0.01388,8.457] rank 133 pure 199.3 dual [-0.00538,7.012]
+   300 residual 0.02896 scale 41.88 primal [-0.009248,9.109] rank 111 pure 199.9 dual [-0.001139,10.52]
+   500 residual 0.02519 scale 47.86 primal [-0.008143,9.817] rank 94 pure 200.3 dual [-0.0005703,13.36]
+  1000 residual 0.02117 scale 62.69 primal [-0.007273,11.88] rank 87 pure 200.7 dual [-0.0003496,19.61]
+load 1/3 mix -52/135
+N 8 vars 29 invariants 845 allowed 792 relations 324 projected ranks 35 283 Gram 3853 total side 219 compressed 206
+singular margin 0.060235886575847 3.979373346008176e-13
+in ideal 0 diagonal monomials []
+projection norms 107.55536215101594 2.5227255836436484e-12 range -2.7254422288995883 2.1718089259003284 178
+     0 residual 14.63 scale 14.35 primal [-5.549,4.422] rank 178 pure 194.7 dual [-3.725,1.172]
+     1 residual 9.051 scale 28.83 primal [-0.7894,5.65] rank 171 pure 192.5 dual [-0.7617,2.422]
+     5 residual 1.144 scale 26.12 primal [-0.1418,6.927] rank 174 pure 193.6 dual [-0.1836,4.637]
+    10 residual 0.3987 scale 26.8 primal [-0.07998,7.208] rank 169 pure 195.6 dual [-0.06476,4.33]
+    30 residual 0.1518 scale 28.1 primal [-0.03776,7.564] rank 173 pure 198.1 dual [-0.01498,3.994]
+   100 residual 0.04615 scale 30.51 primal [-0.0116,7.905] rank 157 pure 199.3 dual [-0.004742,5.523]
+   300 residual 0.01789 scale 34.31 primal [-0.005746,8.266] rank 123 pure 198.8 dual [-0.001341,7.908]
+   500 residual 0.01253 scale 36.97 primal [-0.004434,8.581] rank 109 pure 198.5 dual [-0.0005879,9.537]
+  1000 residual 0.009585 scale 42.49 primal [-0.003472,9.16] rank 96 pure 198.5 dual [-0.0001868,12.68]
+load -1/2 mix 169/180
+N 8 vars 29 invariants 845 allowed 792 relations 324 projected ranks 35 283 Gram 3853 total side 219 compressed 206
+singular margin 0.06715679200071234 5.5999021978474675e-14
+in ideal 0 diagonal monomials []
+projection norms 110.4805824734014 2.592818425967157e-12 range -2.5286263226995302 2.3043733428739515 178
+     0 residual 14.22 scale 14.35 primal [-5.012,4.568] rank 178 pure 194.4 dual [-3.529,1.304]
+     1 residual 8.628 scale 28.27 primal [-0.6193,5.794] rank 174 pure 192.6 dual [-0.8478,2.294]
+     5 residual 0.9869 scale 25.01 primal [-0.1115,7.229] rank 182 pure 195 dual [-0.1416,3.879]
+    10 residual 0.367 scale 25.79 primal [-0.06721,7.418] rank 173 pure 196.4 dual [-0.0493,4.066]
+    30 residual 0.1301 scale 27.23 primal [-0.02924,7.774] rank 175 pure 198.1 dual [-0.01433,4.659]
+   100 residual 0.0406 scale 29.64 primal [-0.01198,7.817] rank 159 pure 199.2 dual [-0.0042,5.884]
+   300 residual 0.02113 scale 34.01 primal [-0.007148,8.09] rank 123 pure 199.6 dual [-0.002217,8.712]
+   500 residual 0.01586 scale 37.51 primal [-0.005423,8.508] rank 117 pure 199.4 dual [-0.001023,10.7]
+  1000 residual 0.01105 scale 44.61 primal [-0.004178,9.21] rank 108 pure 199 dual [-0.0002883,14.5]

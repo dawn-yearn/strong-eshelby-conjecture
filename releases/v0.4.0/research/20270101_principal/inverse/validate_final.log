@@ -1,0 +1,30 @@
+1964 ordinary jobs 383768 bytes 09bde9cfdddc95e66c07d8d847e88f0655fa0f63bfe710c74e370c12f86ed5be
+{"0": {"by_purpose": {"first_common": [1, 2], "first_gram": [1, 1], "first_modes": [1, 2], "first_pencil": [1, 1]}, "count": 4, "local_seconds": 6, "max_local": 2}, "1": {"by_purpose": {"balance": [13, 435], "cross": [18, 97], "detune": [3, 1181], "endpoint": [11, 152], "harmonics": [6, 2363], "horizontal": [4, 152], "horizontal_pencil": [2, 21], "inertia": [6, 204], "multipliers": [5, 358], "phase": [3, 963], "tilt_pencil": [2, 71], "tilt_series": [6, 355]}, "count": 79, "local_seconds": 6351, "max_local": 436}, "2": {"by_purpose": {"balance": [6, 2747], "cross": [26, 4789], "detune": [10, 2306], "endpoint": [20, 1133], "harmonics": [15, 3756], "horizontal_pencil": [10, 2941], "multipliers": [10, 1190], "phase": [27, 9423], "tilt_pencil": [6, 1074], "tilt_series": [18, 2039]}, "count": 148, "local_seconds": 31397, "max_local": 651}, "3": {"by_purpose": {"balance": [16, 6708], "cross": [29, 6805], "detune": [9, 6474], "endpoint": [30, 6812], "finite_raw": [42, 1471], "finite_zero": [42, 1471], "horizontal_cross": [61, 23250], "multipliers": [4, 693], "tilt_pencil": [8, 10856], "tilt_series": [16, 8012]}, "count": 257, "local_seconds": 72552, "max_local": 2922}, "4": {"by_purpose": {"balance": [86, 58948], "cross": [146, 61482], "finite_raw": [421, 29145], "finite_zero": [421, 29145]}, "count": 1074, "local_seconds": 178720, "max_local": 1020}, "5": {"by_purpose": {"balance": [130, 106233], "cross": [226, 192338], "horizontal_deep": [46, 29744]}, "count": 402, "local_seconds": 328315, "max_local": 1136}}
+compiled plan 09bde9cfdddc95e66c07d8d847e88f0655fa0f63bfe710c74e370c12f86ed5be
+unique 1968 Counter({'stripe': 926, 'spectrum': 893, 'family': 114, 'gram': 20, 'catalog': 11})
+ordinary Taylor rows at eight independent multidegrees 6eda6d19959e3b7493c1056dc91456ca72a4c0dd470a37ee5b045327a697b349
+165 symmetric pivot trials, 600 rational root-count intervals PASS
+response congruence incl cubic 2310 verified
+interrupt 25 nodes 3355 bytes
+bad prefix rejected frame boundary
+rejected altered result
+rejected unbound or corrupt checkpoint
+fresh = recovered = cached {'identity': '67e3d87b8c60e0ab16e7493f97180ad43cc2cf4ff6e9633ad499d2341819a1eb', 'passed': True, 'files': {'rows.gz': '4257a7763555047e3acd5288b4d7798b999d8e95f08dd99989578ec5021ebf53', 'result.json': 'd38a6cf8a17eb83ab02b63782ff01c34dbf81424decf9602850fed47672eae04'}, 'nodes': 240, 'max_order': 15, 'projections': 2096}
+outside-grid replays 462
+recovered {'identity': 'c57872c3cd2f5fec114a5f342e8c2506d5c336d1bf31870bd2f2c8a784b1a5fc', 'passed': True, 'files': {'rows.gz': '7235733f259fef72eedda2ff0b8b7ec997adeda2d1ab906ebbc9f6c0d5d4af95', 'result.json': '6da9783bf5aeaa368a610c6f56fe60b2aa471939399dabc189e9f77e2ee9d6ff'}, 'nodes': 93, 'max_order': 6, 'projections': 231, 'max_degree': 6, 'samples': 10, 'checks': 1633}
+branch sign changes OK
+accepted sample 0 family 1287 None
+accepted sample 1 family 107 None
+accepted sample 2 family 755 None
+accepted sample 3 family 364 None
+accepted sample 4 catalog 350 None
+accepted sample 5 gram 629 2
+accepted sample 6 stripe 14 None
+outside-grid replays 32
+accepted sample 7 spectrum 2 None
+outside-grid replays 378
+accepted sample 8 spectrum 24 None
+outside-grid replays 1196
+accepted sample 9 spectrum 198 None
+rejected undeclared seed
+PASS

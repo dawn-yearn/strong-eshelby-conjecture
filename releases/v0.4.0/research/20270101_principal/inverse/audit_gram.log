@@ -1,0 +1,8 @@
+same config, sources, coefficient digest and all nonsearch fields
+c None different fields ['best_minimum']
+c 1/9 different fields ['best_minimum', 'norm', 'witness']
+pilot 57 512248882c3ba3ddfd24f1f3498d80390067c18d619df7b46743ed40da3edf33
+strict PD via reference series and exact Schur complements 1/9 11 [1, 1, 1, 2, 2, 3, 4, 5, 6] total 25
+Office 57 496f88f8d6d068f4ec9706ca42ffaf56bc7ef4bab27dfe56c292e987c10bd90a
+strict PD via reference series and exact Schur complements 1/9 11 [1, 1, 1, 2, 2, 3, 4, 5, 6] total 25
+PASS CacheInfo(hits=5134, misses=246, maxsize=None, currsize=246)

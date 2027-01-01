@@ -1,0 +1,12 @@
+expression, y degree, q degree, sign, positive coefficient counts on (-1,0] and [0,1)
+D2 43 2 1 [120, 99]
+D1 81 4 -1 [374, 320]
+D3 43 2 -1 [120, 105]
+v 121 6 1 [776, 686]
+l 120 6 1 [769, 686]
+m 162 8 -1 [1313, 1179]
+Z 122 6 -1 [783, 672]
+g 44 2 1 [123, 108]
+alpha0 126 6 -1 [791, 700]
+beta0 248 12 -1 [2948, 2535]
+All signs passed.

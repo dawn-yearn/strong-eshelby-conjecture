@@ -1,5 +1,10 @@
 # Research progress
 
+## 1 January 2027 -- v0.4.0
+
+See [the new research narrative](releases/v0.4.0/RESEARCH_PROGRESS.md), [scope and status](releases/v0.4.0/README.md), and [open review questions](releases/v0.4.0/REVIEW_QUESTIONS.md). New evidence includes integer-certified finite rigidity, precisely scoped obstructions, conditional rigidity targets, and a formal all-order degree-drop law. Previous snapshots remain unchanged.
+
+
 ## 31 December 2026 — v0.3.0
 
 See the [current research index](releases/v0.3.0/RESEARCH_PROGRESS.md), [precise hypotheses and status table](releases/v0.3.0/README.md), and [open review questions](releases/v0.3.0/REVIEW_QUESTIONS.md). This snapshot adds a candidate arbitrary-tilt trace criterion and zero-parameter field matching, with their dependencies, retained failed approaches and empirical numerical comparisons. The older snapshots below are retained unchanged.

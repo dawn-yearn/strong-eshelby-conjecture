@@ -1,0 +1,9 @@
+1.016s columns 22808 low 168
+1.527s Gram 361973 2325 max side 211
+6.993s sparse (22976, 20529) 1640728
+7.103s low rank (168, 233) 166
+7.290s estimated L 19.023174664355835
+input resonance 7200 50d124876b184bc2e79e26366fd7e603ec31e8e84fefdcc9c26affc423d42803 {'step': 7200, 'minimum': 0.265589558477897, 'maximum': 472.24411232061664, 'below_one': 1378, 'loss': 0.9389482699825293, 'gram': 2753.4587234061505, 'multipliers': 2015.4047457417792, 'localizers': 0.0, 'low': 6.059868200824316e-13, 'residual': 3.836833399836885e-13}
+{'step': 0, 'minimum': 0.2655895584778849, 'maximum': 472.24411232061647, 'below_one': 1378, 'loss': 0.9389482699825892, 'gram': 2753.4587234061414, 'multipliers': 2015.4047457417792, 'localizers': 0.0, 'low': 1.0642793194335424e-12, 'residual': 3.8681461554588004e-13}
+low 168 rank 166 common denominator bits 319
+written research\20270101_principal\angular_sos\certificate\resonance.json.gz 2839611 bytes

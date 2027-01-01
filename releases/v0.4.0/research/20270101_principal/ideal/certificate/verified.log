@@ -1,0 +1,12 @@
+axial8s0.json 0 axial
+terms 963 bound_bits 80 nodes=3924 products=2271619 max_support=6619 nonzero=0 seconds 0.01
+axial8s0.json 1 axial
+terms 969 bound_bits 81 nodes=3939 products=2273323 max_support=6605 nonzero=0 seconds 0.0
+axial8s0.json 2 axial
+terms 941 bound_bits 78 nodes=3866 products=2241960 max_support=6461 nonzero=0 seconds 0.02
+axial8s0.json 3 axial
+terms 536 bound_bits 58 nodes=2316 products=1655700 max_support=6038 nonzero=0 seconds 0.02
+axial8s1.json 0 axial
+terms 802 bound_bits 60 nodes=3319 products=2058473 max_support=6295 nonzero=0 seconds 0.01
+axial8s2.json 0 axial
+terms 707 bound_bits 59 nodes=2997 products=1936966 max_support=6370 nonzero=0 seconds 0.02

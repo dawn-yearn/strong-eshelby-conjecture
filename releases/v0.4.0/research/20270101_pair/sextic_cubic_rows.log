@@ -1,0 +1,3 @@
+j=5 rows 0,1,2,3,5 passed
+j=6 order 4 modulo affine in u passed
+j=6 zonal for B=0 passed

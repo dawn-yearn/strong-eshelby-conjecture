@@ -1,0 +1,18 @@
+(-3, 3) limit rho=0 1 rho=1 1
+(-5, 2, 3) limit rho=0 19/28 rho=1 1
+(-6, -3, 4, 5) limit rho=0 6016811/14905800 rho=1 2/3
+(-4, -4, 3, 5) limit rho=0 1530329/3864861 rho=1 5/8
+(-4, -3, 2, 2, 3) limit rho=0 19261746119437/76103138034000 rho=1 24/49
+(-5, -2, 3, 3, 3) limit rho=0 2054675368574/8600750733575 rho=1 90/343
+(-4, -3, -2, 2, 3, 4) limit rho=0 59759677187510881813637/386856873502039100160000 rho=1 236/729
+(-4, -3, -2, 2, 2, 2, 3) limit rho=0 2824539632814872833268275211/29873087771827459314355200000 rho=1 160/729
+exact projections 65 PASS
+scale 4 k 3 normalized 0.184631 comparison 0.208642
+scale 4 k 4 normalized 0.182618 comparison 0.206653
+scale 4 k 8 normalized 0.123504 comparison 0.0
+scale 8 k 3 normalized 0.19774 comparison 0.20971
+scale 8 k 8 normalized 0.194592 comparison 0.206653
+scale 8 k 16 normalized 0.100153 comparison 0.0
+scale 16 k 3 normalized 0.203836 comparison 0.209802
+scale 16 k 16 normalized 0.200625 comparison 0.206653
+scale 16 k 32 normalized 0.076496 comparison 0.0

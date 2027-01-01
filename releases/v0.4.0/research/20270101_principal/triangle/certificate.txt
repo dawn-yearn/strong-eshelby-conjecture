@@ -1,0 +1,22 @@
+diagonal profile -15*(z - 1)*(z + 1)*(7*z**2 + 5)/64 matrix (64, 27) nullity 8
+free entries [(4, 0, 0), (4, 0, 1), (4, 1, 1), (5, 0, 0), (5, 0, 1), (5, 1, 1), (6, 0, 0), (7, 0, 0)]
+t 0
+0 size 1 all leading minors positive, determinant = 277861861939/5523217503375
+1 size 3 all leading minors positive, determinant = 354153897369821440108472540464812591/1792615245588962302873108480000000
+2 size 3 all leading minors positive, determinant = 48952712120009582489724993046906379/18486344720136173748378931200000000
+3 size 3 all leading minors positive, determinant = 218300730500784501042836789873209/295781515522178779974062899200000
+4 size 2 all leading minors positive, determinant = 2324/625
+5 size 2 all leading minors positive, determinant = 413/10000
+6 size 1 all leading minors positive, determinant = 109/100
+7 size 1 all leading minors positive, determinant = 13/100
+all circle and diagonal rows agree
+t 1/10
+0 size 1 all leading minors positive, determinant = 14024983894829/428467782080000
+1 size 3 all leading minors positive, determinant = 21868158942422132987270965565983266057702748869/300750931801390677711595615603916800000000000
+2 size 3 all leading minors positive, determinant = 2159485365462796282041798461346753188034721/4135325312269121818534439714553856000000000
+3 size 3 all leading minors positive, determinant = 640734883341841085769565586813344861226173/8270650624538243637068879429107712000000000
+4 size 2 all leading minors positive, determinant = 1890599/1000000
+5 size 2 all leading minors positive, determinant = 37/3125
+6 size 1 all leading minors positive, determinant = 747/500
+7 size 1 all leading minors positive, determinant = 47/200
+all circle and diagonal rows agree

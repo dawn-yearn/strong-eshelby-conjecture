@@ -1,0 +1,10 @@
+weight 0 length 133 normalization 2 max 120
+ power 0 contents 1 support by B degree [0, 22, 30, 26, 0]
+ power 1 contents 2 support by B degree [0, 24, 28, 0, 0]
+ power 2 contents 8 support by B degree [0, 22, 0, 0, 0]
+weight 1 length 126 normalization 6 max 116
+ power 0 contents 1 support by B degree [6, 23, 36, 32, 0]
+ power 1 contents 2 support by B degree [0, 19, 37, 0, 0]
+ power 2 contents 8 support by B degree [6, 21, 0, 0, 0]
+exact reduction 0 0 terms
+exact reduction 1 0 terms

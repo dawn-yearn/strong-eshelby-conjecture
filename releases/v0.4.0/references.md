@@ -1,0 +1,10 @@
+# References and distinctions
+
+- Siyuan Song, [Eshelby Conjecture v1.0.2](https://github.com/ssong26/Eshelby_Conjecture): outer loading ranges \(c\le-1\), \(c\ge1/2\).
+- Siyuan Song, [Eshelby Open Range v1.0.0](https://github.com/ssong26/Eshelby_Open_Range/tree/v1.0.0), [PC #15357](https://github.com/OpenRSI-Foundation/physics-commons/issues/15357): open-range gap and isolation estimates.
+- Siyuan Song, [Long Eshelby Inclusions](https://github.com/ssong26/Long_Eshelby_Inclusions/tree/v1.0.0) [#16291](https://github.com/OpenRSI-Foundation/physics-commons/issues/16291): negative parameter, long tilted inclusions under restrictions; first-field-only sign counterexample.
+- Siyuan Song, [Flat Eshelby Inclusions](https://github.com/ssong26/Flat_Eshelby_Inclusions/tree/v1.0.0) [#16742](https://github.com/OpenRSI-Foundation/physics-commons/issues/16742): new restricted thin and long tilted negative-load classes.
+- Siyuan Song, [Special Eshelby Inclusions v1.0.0](https://github.com/ssong26/Special_Eshelby_Inclusions/tree/v1.0.0) [#18073](https://github.com/OpenRSI-Foundation/physics-commons/issues/18073): containment in a second-field matched ellipsoid and four special shape classes, arbitrary tilt allowed; AI-checked accepted on 1 January 2027. Our quartic and aligned sextic extensions cite this work, distinguish different hypotheses and use both laws where stated. The containment case does not prove containment of every solution.
+- Hesam Mortazavi, [An inequality for equilibrium measures and the strong Eshelby conjecture for inclusions that do not rotate](https://arxiv.org/abs/2612.48237v1): non-rotating inclusions in the nonpositive range after parameter conversion, not arbitrary tilt.
+- Danyang Zhang, [polynomial squared heights](https://github.com/OpenRSI-Foundation/physics-commons/issues/15399), [matched ellipsoid at zero parameter](https://github.com/OpenRSI-Foundation/physics-commons/issues/15922), [v0.3.0](../v0.3.0/README.md). Matching existence is not a general rigidity result.
+- [Earlier literature and references](../v0.3.0/references.md).

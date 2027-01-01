@@ -1,0 +1,20 @@
+weight 0 terms 80
+weight 1 terms 99
+value, constant term and both kernel directions vanish for all three rows
+row lengths [ 25, 31, 22, 39 ]
+rim H,T [ '0', '-576a^3c^2' ]
+c=0 through t^5 H,T [ '-1152zt^4a^2f', '-192zt^4a^3' ]
+row lengths [ 78, 69, 63, 75 ]
+rim H,T [ '-576a^3c -576a^3c^2', '0' ]
+c=0 through t^5 H,T [
+  '1920t^5a^2f 576t^4a^3 -384t^4a^2b -384t^3a^2f -576t^2a^3 2880t^5abf',
+  '4896t^5a^3 576t^5a^2b -960t^4a^2f -672t^3a^3 1920t^5af^2'
+]
+row lengths [ 46, 28, 34, 25 ]
+rim H,T [ '-1152a^3c -1152a^3c^2', '0' ]
+c=0 through t^5 H,T [ '1152t^4a^3 -768t^4a^2b -1152t^2a^3', '-1920t^4a^2f' ]
+Q0 normal derivative vanishes at both vertical normal directions
+c=0 full rows divisible by t^4, t^2; complementary columns checked through t^5
+determinant 227 terms; rim -663552a^6c^3 -663552a^6c^4
+c=0 through t^8 1622016zt^8a^4f^2 -1253376zt^8a^6 -1179648zt^8a^5b -221184zt^6a^6
+PASS

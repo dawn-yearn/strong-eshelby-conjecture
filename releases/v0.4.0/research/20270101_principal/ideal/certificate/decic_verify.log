@@ -1,0 +1,39 @@
+axial10s0.json 0 axial
+terms 4496 bound_bits 197 nodes=19124 products=16842560 max_support=22153 nonzero=0 seconds 0.44
+axial10s0.json 1 axial
+terms 4496 bound_bits 199 nodes=19124 products=16842560 max_support=22153 nonzero=0 seconds 0.3
+axial10s0.json 2 axial
+terms 4496 bound_bits 196 nodes=19124 products=16842560 max_support=22153 nonzero=0 seconds 0.3
+axial10s0.json 3 axial
+terms 4496 bound_bits 197 nodes=19124 products=16842560 max_support=22153 nonzero=0 seconds 0.3
+terms 1 bound_bits 270 nodes=4 products=198 max_support=65 nonzero=65 first_index=59 first_lo=0 seconds 0.02
+face gradient, form 0
+terms 2597 bound_bits 180 nodes=7239 products=1467239 max_support=1266 nonzero=0 seconds 0.05
+terms 2832 bound_bits 181 nodes=7866 products=1556799 max_support=1231 nonzero=0 seconds 0.05
+terms 2822 bound_bits 181 nodes=7814 products=1540629 max_support=1269 nonzero=0 seconds 0.05
+terms 2277 bound_bits 178 nodes=6381 products=1336709 max_support=1240 nonzero=0 seconds 0.05
+terms 2404 bound_bits 179 nodes=6673 products=1355353 max_support=1230 nonzero=0 seconds 0.05
+terms 2380 bound_bits 180 nodes=6605 products=1364838 max_support=1264 nonzero=0 seconds 0.05
+face gradient, form 1
+terms 2597 bound_bits 182 nodes=7239 products=1467239 max_support=1266 nonzero=0 seconds 0.05
+terms 2832 bound_bits 183 nodes=7866 products=1556799 max_support=1231 nonzero=0 seconds 0.05
+terms 2822 bound_bits 183 nodes=7814 products=1540629 max_support=1269 nonzero=0 seconds 0.05
+terms 2277 bound_bits 180 nodes=6381 products=1336709 max_support=1240 nonzero=0 seconds 0.05
+terms 2404 bound_bits 181 nodes=6673 products=1355353 max_support=1230 nonzero=0 seconds 0.05
+terms 2380 bound_bits 182 nodes=6605 products=1364838 max_support=1264 nonzero=0 seconds 0.05
+face gradient, form 2
+terms 2597 bound_bits 179 nodes=7239 products=1467239 max_support=1266 nonzero=0 seconds 0.05
+terms 2832 bound_bits 180 nodes=7866 products=1556799 max_support=1231 nonzero=0 seconds 0.05
+terms 2822 bound_bits 180 nodes=7814 products=1540629 max_support=1269 nonzero=0 seconds 0.05
+terms 2277 bound_bits 178 nodes=6381 products=1336709 max_support=1240 nonzero=0 seconds 0.05
+terms 2404 bound_bits 179 nodes=6673 products=1355353 max_support=1230 nonzero=0 seconds 0.05
+terms 2380 bound_bits 179 nodes=6605 products=1364838 max_support=1264 nonzero=0 seconds 0.05
+face gradient, form 3
+terms 2597 bound_bits 180 nodes=7239 products=1467239 max_support=1266 nonzero=0 seconds 0.05
+terms 2832 bound_bits 181 nodes=7866 products=1556799 max_support=1231 nonzero=0 seconds 0.05
+terms 2822 bound_bits 182 nodes=7814 products=1540629 max_support=1269 nonzero=0 seconds 0.05
+terms 2277 bound_bits 179 nodes=6381 products=1336709 max_support=1240 nonzero=0 seconds 0.05
+terms 2404 bound_bits 180 nodes=6673 products=1355353 max_support=1230 nonzero=0 seconds 0.05
+terms 2380 bound_bits 180 nodes=6605 products=1364838 max_support=1264 nonzero=0 seconds 0.03
+r 1 integer determinant 368113190853038370283962213302981493884311008567658778975854892063821930431426327348625913036314794414585050492117140921016346824817167389456614402261691034988649930185015219064668495141666816
+r 2 integer determinant 194694019220930602734481066254268341718495595041538290564341946363094991265020374866063422900613786473223445801300653138753516703830435989370165406498323806324622770834572833395724296569824218750000000000000000000000000000000000000

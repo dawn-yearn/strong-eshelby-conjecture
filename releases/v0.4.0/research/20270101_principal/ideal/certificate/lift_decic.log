@@ -1,0 +1,51 @@
+reuse 60013
+reuse 60017
+reuse 60029
+reuse 60037
+reuse 60041
+reuse 60077
+reuse 60083
+reuse 60089
+reuse 60091
+reuse 60101
+reuse 60103
+reuse 60107
+reuse 60127
+reuse 60133
+reuse 60139
+reuse 60149
+reuse 60161
+reuse 60167
+reuse 60169
+reuse 60209
+reuse 60217
+reuse 60223
+reuse 60251
+widths [125, 126, 125, 126, 281, 281, 282, 282, 282, 282]
+det bits 466
+denominators [1, 2, 1, 1]
+row height bits [132, 135, 132, 133] CRT modulus bits 366
+reuse 60257
+holdout succeeds 60257
+reuse 60259
+holdout succeeds 60259
+reuse 60271
+holdout succeeds 60271
+reuse 60289
+holdout succeeds 60289
+reuse 60293
+holdout succeeds 60293
+reuse 60317
+holdout succeeds 60317
+reuse 60331
+holdout succeeds 60331
+reuse 60337
+holdout succeeds 60337
+reuse 60343
+holdout succeeds 60343
+reuse 60353
+holdout succeeds 60353
+reuse 60373
+holdout succeeds 60373
+reuse 60383
+holdout succeeds 60383

@@ -1,0 +1,10 @@
+N 6 vars 14 invariants 84 allowed 60 relations 96 projected ranks 8 60 Gram 191 total side 45 compressed 33
+singular margin 0.0034584310168047495 -
+in ideal 60 diagonal monomials [(4, 4), (6, 4), (6, 5), (6, 6)]
+projection norms 32.99999999999999 4.695666096447485e-15 range 0.9999999999999976 1.0000000000000022 33
+     0 residual 2.089 scale 5.745 primal [1.364,1.364] rank 33 pure 21.66 dual [-2.5e-15,2.231e-15]
+     1 residual 1.358 scale 9.191 primal [1.364,1.364] rank 33 pure 21.66 dual [-4.068e-15,3.307e-15]
+     5 residual 0.2424 scale 8.076 primal [1.364,1.364] rank 33 pure 21.66 dual [-3.603e-15,2.988e-15]
+    10 residual 0.02812 scale 7.805 primal [1.364,1.364] rank 33 pure 21.66 dual [-3.401e-15,2.906e-15]
+    30 residual 5.097e-06 scale 7.833 primal [1.364,1.364] rank 33 pure 21.66 dual [-2.831e-15,3.114e-15]
+   100 residual 1.214e-14 scale 7.833 primal [1.364,1.364] rank 33 pure 21.66 dual [-3.492e-15,2.629e-15]
