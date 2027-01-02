@@ -1,0 +1,14 @@
+dim S(e3) = 6
+h(e3) = tr(H6_lo|S(e3)) exact = 2249562232762204366640442387684277384233142667807008958303141/188313052061600422915073682696229992483070663333921035386880
+       = 11.9458646553   T14 = 9.0465030318   h(e3)>T14 = True
+
+h(e) at exact rational sphere points (must satisfy |e|=1):
+  e=(Fraction(0, 1), Fraction(0, 1), Fraction(1, 1)) dim=6 h=11.94586466  h-h(e3)=0.00000000 >=0:True
+  e=(Fraction(3, 13), Fraction(4, 13), Fraction(12, 13)) dim=6 h=14880.41306482  h-h(e3)=14868.46720016 >=0:True
+  e=(Fraction(1, 3), Fraction(2, 3), Fraction(2, 3)) dim=6 h=67351.95563417  h-h(e3)=67340.00976951 >=0:True
+  e=(Fraction(5, 13), Fraction(0, 1), Fraction(12, 13)) dim=6 h=14875.69932910  h-h(e3)=14863.75346444 >=0:True
+  skip non-unit (Fraction(1, 5), Fraction(2, 5), Fraction(2, 5))
+  e=(Fraction(0, 1), Fraction(3, 5), Fraction(4, 5)) dim=6 h=40750.34302407  h-h(e3)=40738.39715942 >=0:True
+  e=(Fraction(8, 17), Fraction(0, 1), Fraction(15, 17)) dim=6 h=23285.64297094  h-h(e3)=23273.69710629 >=0:True
+  e=(Fraction(1, 9), Fraction(4, 9), Fraction(8, 9)) dim=6 h=21972.78048069  h-h(e3)=21960.83461603 >=0:True
+  skip non-unit (Fraction(0, 1), Fraction(1, 3), Fraction(2, 3))

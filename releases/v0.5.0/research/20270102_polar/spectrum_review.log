@@ -1,0 +1,17 @@
+0 {}
+1 {}
+2 {'first': 6, 'first_z': 6, 'joint': 8, 'joint_z': 8}
+3 {'first': 10, 'first_z': 10}
+4 {'joint_z': 6}
+6 {}
+7 {'joint_z': 8}
+9 {'joint': 8, 'first': 8, 'first_z': 8, 'joint_z': 8}
+5 {'joint': 6, 'joint_z': 6, 'first': 10, 'first_z': 10}
+12 {'joint_z': 8, 'joint': 10}
+13 {'joint_z': 8, 'joint': 10}
+10 {'joint_z': 8, 'joint': 10}
+8 {'joint_z': 8, 'joint': 10}
+15 {'joint_z': 9, 'joint': 12, 'first': 12, 'first_z': 12}
+14 {'joint': 8, 'joint_z': 8}
+11 {'joint_z': 6, 'joint': 8, 'first': 10, 'first_z': 10}
+units 16 inertias independently checked 240 {'joint_without_first_at_k': 9}

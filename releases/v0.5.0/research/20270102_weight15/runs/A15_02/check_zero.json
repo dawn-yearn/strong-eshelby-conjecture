@@ -1,0 +1,20 @@
+{
+ "file": "zero.proposal.json",
+ "flag_sha256": "0d0be5a81f074489c3109bbfadd0a28b77ce73dab5bce09997f557d202f07d78",
+ "intermediate": {
+  "layers": [
+   1,
+   1,
+   5,
+   1,
+   5,
+   1,
+   60
+  ],
+  "status": "certified_primal_existence"
+ },
+ "sha256": "1b8be2c47822656f5df9b8044f16daf5a50e1314882051634dd352549072e854",
+ "status": "certified_primal",
+ "strict_pivots": 74,
+ "terms": 142
+}

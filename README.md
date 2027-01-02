@@ -1,5 +1,15 @@
 # The Three-Dimensional Strong Eshelby Conjecture
 
+## 2 January 2027 — Joint physical moments and high-order obstructions (v0.5.0)
+
+Danyang Zhang | Southeast University
+
+**[Read v0.5.0](releases/v0.5.0/README.md)** | [Research progress](releases/v0.5.0/RESEARCH_PROGRESS.md) | [Reproducibility](releases/v0.5.0/VERIFICATION.md) | [Review questions](releases/v0.5.0/REVIEW_QUESTIONS.md)
+
+A joint finite spectral necessary condition and a two-depth growth proposition use ordinary moments of one actual domain. Exact readback of the completed high-order formal campaign records mixed coefficient sign failures, finite positive certificates and frozen extension obstructions. A common angular measure gives additional constraints and exposes a strict finite-depth resonance. The general conjecture remains open. No ongoing experiment or unverified global theorem is included.
+
+
+
 ## 1 January 2027 -- Exact computation and structural rigidity (v0.4.0)
 
 Danyang Zhang | Southeast University
@@ -107,3 +117,4 @@ The current workbench includes **38 proved Lean declarations** (including a wrap
 AI systems contributed substantially to the mathematical derivations, drafting, cross-checks and verification code. No independent human validation or end-to-end formal proof is claimed for this draft.
 
 We welcome corrections, related references and attempts to extend the result. If you find a gap, please open an issue identifying the section, the exact inference and the missing hypothesis or counterexample. The [review notes](REVIEW.md) give short, focused questions for readers who want to check one part of the argument. Please include the revision you reviewed so others can build on your work.
+

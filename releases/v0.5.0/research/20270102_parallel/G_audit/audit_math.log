@@ -1,0 +1,5 @@
+coupling checks OK: 625
+shape checks: [({'m': 3, 'a': '1/8', 'order': 1, 'tilt': '0', 'mix': '0', 'extra': 4}, '1/8'), ({'m': 3, 'a': '1/8', 'order': 2, 'tilt': '0', 'mix': '0', 'extra': 4}, '151/1155'), ({'m': 3, 'a': '1/8', 'order': 2, 'tilt': '1/2', 'mix': '0', 'extra': 4}, '5359/24640'), ({'m': 4, 'a': '1/10', 'order': 2, 'tilt': '1/2', 'mix': '1/2', 'extra': 5}, '426078953/1745944200')]
+moment checks: [({'m': 3, 'a': '1/8', 'order': 1, 'tilt': '0', 'mix': '0', 'extra': 4}, 15, '1/8'), ({'m': 3, 'a': '1/8', 'order': 2, 'tilt': '0', 'mix': '0', 'extra': 4}, 15, '151/1155'), ({'m': 3, 'a': '1/8', 'order': 2, 'tilt': '1/2', 'mix': '0', 'extra': 4}, 15, '5359/24640')]
+ellipsoid moments: d<=5 all harmonics
+radial transfer p=1: n<=8 all (l,m)

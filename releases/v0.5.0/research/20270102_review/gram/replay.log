@@ -1,0 +1,119 @@
+unit 0007 weight 11
+no certificate None degree 2 worst 9 best minimum -0.09599891102155592
+exact PD 1/9 degree 2 sizes [1, 1, 1, 2, 2, 3, 4, 5, 6] total 25 witness 496f88f8d6d068f4ec9706ca42ffaf56bc7ef4bab27dfe56c292e987c10bd90a
+unit 0042 weight 12
+no certificate None degree 1 worst 11 best minimum -0.1855209026033043
+no certificate None degree 2 worst 12 best minimum -0.12192226198643501
+no certificate None degree 3 worst 12 best minimum -0.12050923751526799
+exact PD 1/9 degree 1 sizes [1, 1, 1, 2, 2, 3, 4, 5, 6, 9] total 34 witness 474885bf1378de19a437d8f61b7066ad56fcc66fb5be35bce1ff6a09adf88987
+exact PD 1/9 degree 2 sizes [1, 1, 1, 2, 2, 3, 4, 5, 6, 9] total 34 witness 7ed4ca2ac8ed97acc5f6cc61e95b0a0cb8d9cc735bca65485d8453f14420334a
+exact PD 1/9 degree 3 sizes [1, 1, 1, 2, 2, 3, 4, 5, 6, 9] total 34 witness 377691bed52ae0a7887b0d2b0c0d59b00f37d0d74b2ee52d8ee483973d567331
+no certificate 0 degree 1 worst 12 best minimum -0.03948415478934169
+exact PD 0 degree 2 sizes [1, 1, 1, 2, 2, 3, 4, 5, 6, 9] total 34 witness 079cb74387a190d19fcd80b865871f996e64aeddca8375f156976f0bce5a0723
+exact PD 0 degree 3 sizes [1, 1, 1, 2, 2, 3, 4, 5, 6, 9] total 34 witness 3a05ba052561d0e2c54d4e188935d7ae841b46a22971efa3cb76d5649893ba9e
+no certificate 1/11 degree 1 worst 11 best minimum -0.24949155640419124
+exact PD 1/11 degree 2 sizes [1, 1, 1, 2, 2, 3, 4, 5, 6, 9] total 34 witness 758edac62a63f379a0fbbcc3a699aac221a8aa3af92552baf7868851de2fcbfc
+exact PD 1/11 degree 3 sizes [1, 1, 1, 2, 2, 3, 4, 5, 6, 9] total 34 witness 37ab85715522ad5c23ea95ba5ecec74d4441d88dafceb512fe08e2201798c768
+unit 0047 weight 13
+no certificate None degree 1 worst 12 best minimum -0.22675337845193266
+no certificate None degree 2 worst 13 best minimum -0.16872347330425044
+no certificate None degree 3 worst 13 best minimum -0.16969694062667542
+no certificate 1/9 degree 1 worst 9 best minimum -0.19532648352674517
+exact PD 1/9 degree 2 sizes [1, 1, 1, 2, 2, 3, 4, 5, 6, 9, 10] total 44 witness 7ae8cfc08ed21b2656843c86e448e0ea8163f3d4c70f0b4b62e72455932cd202
+exact PD 1/9 degree 3 sizes [1, 1, 1, 2, 2, 3, 4, 5, 6, 9, 10] total 44 witness 6b0547f77b37170c5ebf5fc7618927655c02cc5f265aa5775c5de1faa53f51b7
+no certificate 0 degree 1 worst 9 best minimum -0.20898284111103785
+exact PD 0 degree 2 sizes [1, 1, 1, 2, 2, 3, 4, 5, 6, 9, 10] total 44 witness cd5c99c53acf9fdf2af548ef4793b7a9d6517eae4a0e5bf057ca162f927b3a63
+exact PD 0 degree 3 sizes [1, 1, 1, 2, 2, 3, 4, 5, 6, 9, 10] total 44 witness a2be0277ea809b018f15a544599cdfabf6a4bb84becdea7f21b4b82503533648
+no certificate 1/11 degree 1 worst 12 best minimum -0.31735082964917327
+exact PD 1/11 degree 2 sizes [1, 1, 1, 2, 2, 3, 4, 5, 6, 9, 10] total 44 witness d7bbd7544c14028d720efe4f8fa585e80aa6be17e231af5750e12ff91da5c77d
+exact PD 1/11 degree 3 sizes [1, 1, 1, 2, 2, 3, 4, 5, 6, 9, 10] total 44 witness 676634ae7824574a2793f7e0999cfda146877a6e5bffdc20b63fba33c0f221f1
+unit 0066 weight 14
+no certificate None degree 1 worst 13 best minimum -0.24270969065179476
+no certificate None degree 2 worst 13 best minimum -0.26474629139582273
+no certificate None degree 3 worst 13 best minimum -0.24713358583771225
+no certificate 1/9 degree 1 worst 13 best minimum -0.21937725790545187
+no certificate 1/9 degree 2 worst 14 best minimum -0.19248445944932402
+exact PD 1/9 degree 3 sizes [1, 1, 1, 2, 2, 3, 4, 5, 6, 9, 10, 13] total 57 witness 4600adf83c5675711573e02cd2f7afe3eabaebe54df067980689a138e72ef153
+no certificate 0 degree 1 worst 13 best minimum -0.21614871508505162
+no certificate 0 degree 2 worst 14 best minimum -0.18311293448349716
+no certificate 0 degree 3 worst 14 best minimum -0.058368462159988345
+no certificate 1/11 degree 1 worst 12 best minimum -0.28552171146631306
+no certificate 1/11 degree 2 worst 14 best minimum -0.2464615537548488
+exact PD 1/11 degree 3 sizes [1, 1, 1, 2, 2, 3, 4, 5, 6, 9, 10, 13] total 57 witness 70fddd782536928a988c29816043deb7ee47989ec06bbe33df3d8e5d4a9b8d89
+unit 0071 weight 15
+no certificate None degree 1 worst 13 best minimum -0.25942132200886064
+no certificate None degree 2 worst 14 best minimum -0.29862423282302747
+no certificate None degree 3 worst 14 best minimum -0.3196017440092438
+no certificate 1/9 degree 1 worst 14 best minimum -0.20922885064110588
+no certificate 1/9 degree 2 worst 12 best minimum -0.2535543472222924
+no certificate 1/9 degree 3 worst 15 best minimum -0.1851815133576666
+no certificate 0 degree 1 worst 14 best minimum -0.21257078509031815
+no certificate 0 degree 2 worst 12 best minimum -0.23991548591590361
+no certificate 0 degree 3 worst 15 best minimum -0.22807509827259495
+no certificate 1/11 degree 1 worst 15 best minimum -0.32851933435368813
+no certificate 1/11 degree 2 worst 15 best minimum -0.3050085346333469
+no certificate 1/11 degree 3 worst 15 best minimum -0.1752260160780487
+unit 0073 weight 16
+no certificate None degree 1 worst 15 best minimum -0.24705355914127977
+no certificate None degree 2 worst 15 best minimum -0.3403157114527816
+no certificate None degree 3 worst 14 best minimum -0.2514264830765639
+no certificate 1/9 degree 1 worst 15 best minimum -0.23905522397882784
+no certificate 1/9 degree 2 worst 12 best minimum -0.21993092182770213
+no certificate 1/9 degree 3 worst 15 best minimum -0.2739603685086451
+no certificate 0 degree 1 worst 15 best minimum -0.2461475841280123
+no certificate 0 degree 2 worst 13 best minimum -0.22644731140678773
+no certificate 0 degree 3 worst 15 best minimum -0.27053007637636667
+no certificate 1/11 degree 1 worst 15 best minimum -0.3305603260114504
+no certificate 1/11 degree 2 worst 16 best minimum -0.33704144808138886
+no certificate 1/11 degree 3 worst 15 best minimum -0.29843238598797844
+unit 0113 weight 17
+no certificate None degree 2 worst 15 best minimum -0.3340985541400985
+no certificate None degree 3 worst 16 best minimum -0.2569306999065266
+unit 0114 weight 17
+no certificate 1/9 degree 2 worst 15 best minimum -0.21755510963973795
+no certificate 1/9 degree 3 worst 15 best minimum -0.21890289952311184
+unit 0115 weight 17
+no certificate -1/4 degree 2 worst 15 best minimum -0.21457792873756967
+no certificate -1/4 degree 3 worst 15 best minimum -0.23876437847085163
+unit 0116 weight 17
+no certificate 1/11 degree 2 worst 15 best minimum -0.2934762755379247
+no certificate 1/11 degree 3 worst 15 best minimum -0.2835043041283018
+unit 0117 weight 17
+no certificate 0 degree 2 worst 15 best minimum -0.21015725417447104
+no certificate 0 degree 3 worst 15 best minimum -0.22814567474367187
+unit 0140 weight 18
+no certificate 0 degree 2 worst 15 best minimum -0.24577843245879877
+no certificate 0 degree 3 worst 18 best minimum -0.3299293789330605
+unit 0141 weight 18
+no certificate -1/4 degree 2 worst 15 best minimum -0.24786519614091956
+no certificate -1/4 degree 3 worst 18 best minimum -0.33552750429482703
+unit 0142 weight 18
+no certificate 1/11 degree 2 worst 18 best minimum -0.3507064423118094
+no certificate 1/11 degree 3 worst 18 best minimum -0.3345699531305605
+unit 0143 weight 18
+no certificate 1/9 degree 2 worst 15 best minimum -0.2557039474505486
+no certificate 1/9 degree 3 worst 18 best minimum -0.28588631453400276
+unit 0144 weight 18
+no certificate None degree 2 worst 17 best minimum -0.30115166459894743
+no certificate None degree 3 worst 14 best minimum -0.2572924174786934
+unit 0324 weight 15
+no certificate 1/9 degree 4 worst 15 best minimum -0.23803692860116138
+no certificate 1/9 degree 6 worst 15 best minimum -0.23803692869827828
+no certificate 0 degree 4 worst 15 best minimum -0.25063537014495946
+no certificate 0 degree 6 worst 15 best minimum -0.25063537021539833
+unit 0336 weight 16
+no certificate 1/9 degree 4 worst 16 best minimum -0.2386976969950467
+no certificate 1/9 degree 6 worst 15 best minimum -0.23533872168242584
+no certificate 0 degree 4 worst 16 best minimum -0.27940704149613416
+no certificate 0 degree 6 worst 16 best minimum -0.2762318722211446
+unit 0351 weight 17
+no certificate 1/9 degree 4 worst 16 best minimum -0.25658998981660436
+no certificate 1/9 degree 6 worst 16 best minimum -0.2624827832546688
+no certificate 0 degree 4 worst 16 best minimum -0.2805461224285124
+no certificate 0 degree 6 worst 16 best minimum -0.2843979110010595
+unit 0408 weight 18
+no certificate 1/9 degree 4 worst 17 best minimum -0.2527217165761597
+no certificate 1/9 degree 6 worst 17 best minimum -0.2615153260886246
+no certificate 0 degree 4 worst 17 best minimum -0.27068735145605716
+no certificate 0 degree 6 worst 17 best minimum -0.27644804786621824
+certified 16 uncertified 82

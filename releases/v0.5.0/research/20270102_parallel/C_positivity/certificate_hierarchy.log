@@ -1,0 +1,31 @@
+T14 exact = 2827837384766546/312589005369039 = 9.046503031762214
+Basis B(c)=B0+c*B1 at e3 is depth-independent; Q=det Gram shared.
+
+depth  4: degP=4 degQ=4  roots(F)=2
+   tr(0)=414.041271  lim_inf=1574.076361  tr(11/100)=0.84528774  dip<T14=True
+   global min over c at e3 = 0.6544041260  at c~0.11185260083235415  min<T14=True
+   certified tr<T14 window: (0.09939431, 0.12397838)
+   F_n>0 GLOBALLY for all c in R (0 real roots, lead>0, F(0)>0): False
+depth  6: degP=4 degQ=4  roots(F)=0
+   tr(0)=19999.130048  lim_inf=76805.047318  tr(11/100)=17.68481779  dip<T14=False
+   global min over c at e3 = 12.9108405568  at c~0.11132617830045673  min<T14=False
+   NO window with tr<T14 at e3  ==> e3-axis fully excluded at this depth
+   F_n>0 GLOBALLY for all c in R (0 real roots, lead>0, F(0)>0): True
+depth  8: degP=4 degQ=4  roots(F)=0
+   tr(0)=917631.084811  lim_inf=3528617.510082  tr(11/100)=818.75627012  dip<T14=False
+   global min over c at e3 = 622.8642937434  at c~0.11125332727440815  min<T14=False
+   NO window with tr<T14 at e3  ==> e3-axis fully excluded at this depth
+   F_n>0 GLOBALLY for all c in R (0 real roots, lead>0, F(0)>0): True
+depth 10: degP=4 degQ=4  roots(F)=0
+   tr(0)=40554274.931388  lim_inf=155819800.235064  tr(11/100)=32658.35006764  dip<T14=False
+   global min over c at e3 = 23315.4620140516  at c~0.11130251243955228  min<T14=False
+   NO window with tr<T14 at e3  ==> e3-axis fully excluded at this depth
+   F_n>0 GLOBALLY for all c in R (0 real roots, lead>0, F(0)>0): True
+
+Float check that e3 is the global worst axis (min over e,c):
+  depth  4: min_over_ec=0.845288 at th,ph=(0, 0) c=0.11  (e3 worst=True)
+  depth  6: min_over_ec=17.684818 at th,ph=(0, 0) c=0.11  (e3 worst=True)
+  depth  8: min_over_ec=818.756270 at th,ph=(0, 0) c=0.11  (e3 worst=True)
+  depth 10: min_over_ec=32658.350068 at th,ph=(0, 0) c=0.11  (e3 worst=True)
+
+Done.  Threshold/window decisions exact Fraction; axis scan float (labelled).

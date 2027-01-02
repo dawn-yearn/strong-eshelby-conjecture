@@ -1,0 +1,29 @@
+=== depth-4 obstruction at e3, unit 2 ===
+T14 (exact) = 2827837384766546/312589005369039 = 9.046503031762214
+  c=0  tr=414.04127080159446  matches_independent_basis=True  detG>0=True
+  c=11/100  tr=0.8452877414211151  matches_independent_basis=True  detG>0=True
+  c=1/5  tr=401.80138957345474  matches_independent_basis=True  detG>0=True
+  c=1  tr=1629.6301397263899  matches_independent_basis=True  detG>0=True
+
+(1) COUNTEREXAMPLE LOADING  e=e3, c=11/100:
+    tr(H_lo|_W) = 661976519813436598253296202924321397858460227644867862816875207/783137489608577678776916924228811669739345967606777409863417856
+    T14         = 2827837384766546/312589005369039
+    tr < T14    = True   (margin T14-tr = 8.201215290341098 )
+
+(2) deg Q = 4  deg P = 4
+    interpolation verified at extra rational points
+    deg F = 4
+    real roots of F in (-50,50): 2  isolated intervals: 2
+    windows where tr<T14 (F<0), rational brackets:
+      (13660649975/137438953472, 8519729575/68719476736)  ~ (0.099394, 0.123978)
+    c=11/100 inside a negative window: True
+
+(3) limiting regimes:
+    tr(0) = 414.04127080159446
+    lim_{c->+-inf} tr(c) = P_lead/Q_lead = 1574.0763614400928  > T14: True
+
+(4) critical points of tr(c) in (0,1): 1
+    min tr ~ 0.6544041260  bracket c in (1921613049/17179869184,960806525/8589934592)
+    min < T14: True
+
+Done.  All comparisons exact Fraction.

@@ -1,0 +1,25 @@
+=== TRUE depth-4 compression (exact recomputation) ===
+receivers= 25  V= 0.7098569468939839
+H_true - H_lo PSD: True  (certified lower bound valid)
+  c=0  tr(H_true)=414.0412708016  tr(H_lo)=414.0412708016  tr_true<T14=False
+  c=11/100  tr(H_true)=0.8452877414  tr(H_lo)=0.8452877414  tr_true<T14=True
+  c=1/5  tr(H_true)=401.8013895735  tr(H_lo)=401.8013895735  tr_true<T14=False
+  OBSTRUCTION confirmed on TRUE compression: tr(H4|W(e3,11/100)) < T14 = True
+  margin T14 - tr_true = 8.201215290341098
+
+  Canonical witness c=14/125:
+    tr(H4_true|W(e3,14/125)) = 0.6556179499
+    kappa_lo (certified floor lower bound) = 0.8255828280
+    tr < kappa_lo : True
+    => lambda_max(H4|W) <= tr < kappa_lo <= kappa_* <= lambda_min(M_mu)
+    => H4|W ≺ M_mu STRICTLY: full common-measure matrix inequality SATISFIED.
+    => NO depth-4 common-measure certificate (trace/dual/rank-one/matrix) can exclude (e3,14/125).
+
+=== depth-6 first-law (c-independent) exact certificate ===
+  tr(H6_true|V2(e3)) = 8.42725083   tr(H6_lo|V2(e3)) = 8.42725083
+  T3 = 3.34883434   scalar first-law threshold = 5
+  tr(H6_lo|V2(e3)) > T3 : True   > 5 : True
+  stored first_all (exact Sylvester on reflection frame): True
+  stored lower_counts: [3, 3, 4]  sums8: [60, 28]
+
+Done.  TRUE compression recomputed exactly; lower-bound validity checked.

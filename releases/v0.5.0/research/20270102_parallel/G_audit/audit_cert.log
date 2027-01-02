@@ -1,0 +1,7 @@
+random Loewner bound checks: 80
+low precision bounds: {'tested': 253, 'none': 27, 'bad': 0}
+random inertia checks: 180
+pilot records audited: 80 unresolved: 0
+threshold lower inertia and sums8 exactly replayed: 80
+claim (5, 6, [2, 7, 7], [0, 132], [2, 7, 7], False, False, True)
+claim (8, 10, [2, 9, 11], [4, 424], [2, 9, 11], False, False, True)

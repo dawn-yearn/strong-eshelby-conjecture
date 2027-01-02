@@ -1,0 +1,26 @@
+# Strong Eshelby: joint physical moments and high-order obstructions (v0.5.0)
+
+**2 January 2027 · Danyang Zhang | Southeast University · Open research snapshot**
+
+The general three-dimensional single-loading Strong Eshelby conjecture remains open. This release records a shift from formal high-order expansion near a sphere toward a joint moment representation of a single actual domain. It preserves exact partial results, counterexamples to auxiliary conjectures, verification code and the limits of each method. It does **not** claim a nonellipsoidal exact two-law solution or a general rigidity theorem.
+
+## Contents
+
+| Result | Status and scope | Sources |
+|---|---|---|
+| Joint spectral test from ordinary moments | For a bounded connected admissible inclusion, simultaneously constant physical symbol responses force the sum of the eight smallest generalized eigenvalues of the fourteen-dimensional mean-zero harmonic compression to be at most 14; three smallest on the five-dimensional quadratic space sum to at most 5. A strict violation excludes every loading axis and common real material parameter in the repeated-eigenvalue problem. No near-sphere assumption. **Finite necessary condition**, not sufficiency. | [Proof](research/20270102_polar/THEOREM.md), [independent adversarial audit](research/20270102_parallel/G_audit/AUDIT.md) |
+| Two-depth spectral growth | For fixed finite harmonic probes around an interior ball with the normalization in the proof, exactly the rank of the stacked positive-degree Taylor covectors has strictly positive log-growth slope. This characterizes the number of sampled growing directions; it does not prove a universal rank lower bound. | [Proposition](research/20270102_polar/SPECTRAL_RATE.md), [audit](research/20270102_parallel/G_audit/PROOFS.md) |
+| Exact high-order formal calculation | The completed overnight run sealed 1,751 of 1,968 units (order up to 48, 20,490,358 calculated channels, 855,216 reconstructed rational functions and 18,055,612 held-out evaluations, with overlaps). The unrestricted mixed zero-material coefficient sign conjecture fails, even for modes of magnitude ≥3; a concrete order-ten coefficient is strictly negative and all higher indices in that word vanish. This is not a physical counterexample. | [Readback and exact examples](research/20270102_review/README.md), [grading / integral square](research/20270102_review/GRADING.md), [Gram replay](research/20270102_review/gram/README.md) |
+| Joint finite positivity and failure of extension | Two exact raw-sectoral weight-14 positive certificates at c=1/9,1/11; A15_02 gives a weight-15 certificate at c=0 (142 terms, 74 positive pivots). The frozen certificate fails at higher weights even on products of a common amplitude vector. Three other A15 cases remain undecided. | [A15 audit](research/20270102_weight15/runs/DOT_A15_02_AUDIT.md), [frozen common-product evaluation](research/20270102_frozen/adverse.py) |
+| One common angular measure and its limitations | A density-floor and matrix inequality strengthen the earlier scalar bounds. Exact true depth-4 compression for pilot 2 at e3, c=14/125 passes the entire proposed matrix inequality: tr≈0.655618<certified floor≈0.825583. Thus the indicated common-measure test cannot exclude this loading at depth 4. A depth-independent six-dimensional core reduces part of the parameter problem. Existing first-law test already excludes all axes at depth 6; **not a new physical exclusion from the common-measure method**. | [Detailed proofs](research/20270102_parallel/C_positivity/PROOFS.md), [exact replay](research/20270102_parallel/C_positivity/verify_exact.py), [limitations](research/20270102_parallel/C_positivity/FAILURES.md) |
+
+The pilot computations use prescribed test geometries including a sphere and ellipsoid controls. Modified nonellipsoidal shapes cancel first-law perturbation coefficients to second order only; they are **not** asserted to be exact first-law solutions. The ongoing later high-depth production experiment is not included. Earlier partial theorem releases, including the [v0.4.0 octic result](../v0.4.0/README.md), remain separate.
+
+## Reproducibility and provenance
+
+[Reproduction instructions](VERIFICATION.md) · [Research progress](RESEARCH_PROGRESS.md) · [Review questions](REVIEW_QUESTIONS.md) · [Source hashes](SOURCES.json).
+
+The source files/notes include the complete completed pilot results and a selected subset of the verified overnight archive with the original terminal inventory, all twenty Gram units, representative exact mixed-sign rows, A15 inputs, and compact detuning-header excerpts. The **entire 2.34 GiB original archive is not distributed**. Readback figures refer to the locally verified full archive; the public replay covers the selected evidence and cannot revalidate all unshipped data. Some historical notes link to other unreleased working notes; those are not implied to be supplied or independently verified. The code and audit scope are documented separately. The full conjecture is not solved.
+
+Substantial AI assistance contributed to the research, symbolic calculations, code and independent adversarial review. No independent human refereeing or end-to-end formal verification is claimed. Text is CC BY 4.0 and code Apache-2.0; see the included licenses. Earlier snapshots retain their terms.
+

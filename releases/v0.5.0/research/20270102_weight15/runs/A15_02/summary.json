@@ -1,0 +1,146 @@
+{
+ "begin": "2027-01-02T05:59:20.638926+00:00",
+ "checked": {
+  "axial": {
+   "file": "axial.proposal.json",
+   "sha256": "ae41dbcef92c028c1f46224b2b9bc702bffacd4909e11ebefd8882a22ac7985c",
+   "status": "undecided"
+  },
+  "eleventh": {
+   "file": "eleventh.proposal.json",
+   "sha256": "46ae6434c3ce3a8c34be20b223516b587472eb382029ff6b6f9079aaaaf57a0d",
+   "status": "undecided"
+  },
+  "ninth": {
+   "file": "ninth.proposal.json",
+   "sha256": "99962aba1c715979ba42727508b01f3f0fa1d76680d2b9f2571d7b94700cc025",
+   "status": "undecided"
+  },
+  "zero": {
+   "file": "zero.proposal.json",
+   "flag_sha256": "0d0be5a81f074489c3109bbfadd0a28b77ce73dab5bce09997f557d202f07d78",
+   "intermediate": {
+    "layers": [
+     1,
+     1,
+     5,
+     1,
+     5,
+     1,
+     60
+    ],
+    "status": "certified_primal_existence"
+   },
+   "sha256": "1b8be2c47822656f5df9b8044f16daf5a50e1314882051634dd352549072e854",
+   "status": "certified_primal",
+   "strict_pivots": 74,
+   "terms": 142
+  }
+ },
+ "conclusions": {
+  "axial": "undecided",
+  "eleventh": "undecided",
+  "ninth": "undecided",
+  "zero": "certified_primal"
+ },
+ "elapsed_seconds": 36.281,
+ "end": "2027-01-02T05:59:56.919036+00:00",
+ "executable": "C:\\Users\\Stan\\miniconda3\\envs\\pinn_torch\\python.exe",
+ "gate_sha256": "70250b28729a4dcc403ff35ce4816729431df9e0d76f5bed869eeff720ee71b3",
+ "limits_seconds": [
+  120,
+  140,
+  45,
+  105
+ ],
+ "mode": "run",
+ "packages": {
+  "numpy": "2.2.6",
+  "scipy": "1.15.2"
+ },
+ "parent": "A15_02",
+ "platform": "Windows-10-10.0.26100-SP0",
+ "post_sha256": "feec6311dd4d6f269beb42fe861cf7407c89b56aa67f9b4631d1981041496cc6",
+ "python": "3.10.20 | packaged by Anaconda, Inc. | (main, Jun 11 2026, 15:13:20) [MSC v.1942 64 bit (AMD64)]",
+ "sources": {
+  "audit_review.py": "1da231ba1ccdbb57cb29ebd7b174a6dbac9353b586803a13bd703d72779a56d8",
+  "exact.py": "1675f21a56ccbc2df4fc58fd55f37914cb5950cd576fe821f4d564601ac599ea",
+  "run.py": "d8eab978d561157ebfaf69d0494e93685f73015d7d3e78bd37b8bc9263a7228d",
+  "search.py": "5962c6e89d16bd841de27ed89304f73407f31b622979ae170aefb3c1ee4258f6",
+  "validate.py": "daadc6906df069a753ed017cf6e209ba96d26da4e7662b8f9afd3782c00056b1"
+ },
+ "stages": [
+  {
+   "name": "gate",
+   "returncode": 0,
+   "seconds": 1.266,
+   "start": "2027-01-02T05:59:20.668656+00:00",
+   "state": "done"
+  },
+  {
+   "name": "ninth",
+   "returncode": 0,
+   "seconds": 8.359,
+   "start": "2027-01-02T05:59:21.941804+00:00",
+   "state": "done"
+  },
+  {
+   "name": "check_ninth",
+   "returncode": 0,
+   "seconds": 0.141,
+   "start": "2027-01-02T05:59:30.296858+00:00",
+   "state": "done"
+  },
+  {
+   "name": "eleventh",
+   "returncode": 0,
+   "seconds": 8.313,
+   "start": "2027-01-02T05:59:30.450907+00:00",
+   "state": "done"
+  },
+  {
+   "name": "check_eleventh",
+   "returncode": 0,
+   "seconds": 0.14,
+   "start": "2027-01-02T05:59:38.770967+00:00",
+   "state": "done"
+  },
+  {
+   "name": "zero",
+   "returncode": 0,
+   "seconds": 5.703,
+   "start": "2027-01-02T05:59:38.923903+00:00",
+   "state": "done"
+  },
+  {
+   "name": "check_zero",
+   "returncode": 0,
+   "seconds": 0.641,
+   "start": "2027-01-02T05:59:44.633375+00:00",
+   "state": "done"
+  },
+  {
+   "name": "axial",
+   "returncode": 0,
+   "seconds": 9.187,
+   "start": "2027-01-02T05:59:45.270385+00:00",
+   "state": "done"
+  },
+  {
+   "name": "check_axial",
+   "returncode": 0,
+   "seconds": 0.14,
+   "start": "2027-01-02T05:59:54.464355+00:00",
+   "state": "done"
+  },
+  {
+   "name": "post",
+   "returncode": 0,
+   "seconds": 2.297,
+   "start": "2027-01-02T05:59:54.612242+00:00",
+   "state": "done"
+  }
+ ],
+ "state": "finished",
+ "threads": 1
+}

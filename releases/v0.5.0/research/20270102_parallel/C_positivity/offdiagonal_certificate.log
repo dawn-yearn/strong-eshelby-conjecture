@@ -1,0 +1,19 @@
+Synthetic off-diagonal separation (exact):
+  kappa 3/4
+  H(phi,phi) 5
+  max_phi2 15/4
+  mu_upper_for_phi2 27/16
+  trace_H_on_W 5
+  T14 19/2
+  full_space_sum8_smallest 0
+  rank_one_dual_passes False
+  strengthened_trace_passes True
+Unit 2 depth 4 fixed-loading exact trace test:
+  unit 2
+  depth 4
+  axis (0,0,1)
+  c 0
+  trace 136446406922195759045898104525841159947462113292894435081118353/329547841107800740101378944718402486845373660834361811927040
+  trace_float 414.04127080159446
+  T14_float 9.046503031762214
+  excluded_at_this_loading True

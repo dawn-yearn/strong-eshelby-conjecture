@@ -1,0 +1,1104 @@
+{
+  "count": 1751,
+  "depth": {
+    "catalog": 16,
+    "family": 48,
+    "gram": 12,
+    "spectrum": 18,
+    "stripe": 18
+  },
+  "first": {
+    "catalog_pullback_-1/4_pivot_0": [
+      54,
+      "L1_0046_inertia",
+      10,
+      "+-+-+",
+      "+---+"
+    ],
+    "catalog_pullback_-1/4_pivot_1": [
+      54,
+      "L1_0046_inertia",
+      10,
+      "+-+-+",
+      "+---+"
+    ],
+    "catalog_pullback_-1/4_pivot_2": [
+      54,
+      "L1_0046_inertia",
+      10,
+      "+-+-+",
+      "+---+"
+    ],
+    "catalog_pullback_-1/4_pivot_3": [
+      54,
+      "L1_0046_inertia",
+      10,
+      "+-+-+",
+      "+---+"
+    ],
+    "catalog_pullback_-1/4_pivot_4": [
+      54,
+      "L1_0046_inertia",
+      8,
+      "+-+",
+      "+--"
+    ],
+    "catalog_pullback_-1/4_pivot_5": [
+      54,
+      "L1_0046_inertia",
+      8,
+      "+-+",
+      "+--"
+    ],
+    "catalog_pullback_-1/4_pivot_6": [
+      54,
+      "L1_0046_inertia",
+      8,
+      "+-+",
+      "+--"
+    ],
+    "catalog_pullback_-1/4_pivot_7": [
+      54,
+      "L1_0046_inertia",
+      9,
+      "+-++",
+      "+--+"
+    ],
+    "catalog_pullback_0_pivot_0": [
+      6,
+      "L0_0002_first_modes",
+      6,
+      "++",
+      "+-"
+    ],
+    "catalog_pullback_0_pivot_1": [
+      6,
+      "L0_0002_first_modes",
+      6,
+      "++",
+      "+-"
+    ],
+    "catalog_pullback_0_pivot_2": [
+      6,
+      "L0_0002_first_modes",
+      7,
+      "++",
+      "+-"
+    ],
+    "catalog_pullback_0_pivot_3": [
+      6,
+      "L0_0002_first_modes",
+      10,
+      "+-+-+",
+      "+---+"
+    ],
+    "catalog_pullback_0_pivot_4": [
+      6,
+      "L0_0002_first_modes",
+      8,
+      "+-+",
+      "+--"
+    ],
+    "catalog_pullback_0_pivot_5": [
+      6,
+      "L0_0002_first_modes",
+      10,
+      "+-+-+",
+      "+---+"
+    ],
+    "catalog_pullback_0_pivot_6": [
+      6,
+      "L0_0002_first_modes",
+      8,
+      "+-+",
+      "+--"
+    ],
+    "catalog_pullback_0_pivot_7": [
+      6,
+      "L0_0002_first_modes",
+      9,
+      "+-++",
+      "+--+"
+    ],
+    "catalog_pullback_0_two_sided_edge-": [
+      58,
+      "L1_0050_horizontal",
+      [
+        [
+          -7,
+          -3,
+          -3,
+          -3,
+          2,
+          2,
+          2
+        ],
+        1
+      ]
+    ],
+    "catalog_pullback_1/10_one_side_edge-": [
+      52,
+      "L1_0044_inertia",
+      [
+        [
+          -20,
+          3,
+          17
+        ],
+        1
+      ]
+    ],
+    "catalog_pullback_1/10_one_side_interior-": [
+      52,
+      "L1_0044_inertia",
+      [
+        [
+          -17,
+          -3,
+          6
+        ],
+        2
+      ]
+    ],
+    "catalog_pullback_1/10_pivot_0": [
+      52,
+      "L1_0044_inertia",
+      9,
+      "++-+",
+      "+--+"
+    ],
+    "catalog_pullback_1/10_pivot_1": [
+      52,
+      "L1_0044_inertia",
+      9,
+      "++-+",
+      "+--+"
+    ],
+    "catalog_pullback_1/10_pivot_2": [
+      52,
+      "L1_0044_inertia",
+      9,
+      "++-+",
+      "+--+"
+    ],
+    "catalog_pullback_1/10_pivot_3": [
+      52,
+      "L1_0044_inertia",
+      9,
+      "++--",
+      "+--+"
+    ],
+    "catalog_pullback_1/10_pivot_4": [
+      52,
+      "L1_0044_inertia",
+      10,
+      "++--+",
+      "+---+"
+    ],
+    "catalog_pullback_1/10_pivot_5": [
+      52,
+      "L1_0044_inertia",
+      8,
+      "+-+",
+      "+--"
+    ],
+    "catalog_pullback_1/10_pivot_6": [
+      52,
+      "L1_0044_inertia",
+      8,
+      "+-+",
+      "+--"
+    ],
+    "catalog_pullback_1/10_pivot_7": [
+      52,
+      "L1_0044_inertia",
+      9,
+      "+-++",
+      "+--+"
+    ],
+    "catalog_pullback_1/10_two_sided_edge-": [
+      52,
+      "L1_0044_inertia",
+      [
+        [
+          -17,
+          -3,
+          3,
+          6
+        ],
+        1
+      ]
+    ],
+    "catalog_pullback_1/10_two_sided_interior-": [
+      52,
+      "L1_0044_inertia",
+      [
+        [
+          -17,
+          -3,
+          3,
+          6
+        ],
+        2
+      ]
+    ],
+    "catalog_pullback_1/11_one_side_edge-": [
+      50,
+      "L1_0042_inertia",
+      [
+        [
+          -17,
+          -3,
+          6
+        ],
+        1
+      ]
+    ],
+    "catalog_pullback_1/11_one_side_interior-": [
+      50,
+      "L1_0042_inertia",
+      [
+        [
+          -9,
+          6,
+          6
+        ],
+        2
+      ]
+    ],
+    "catalog_pullback_1/11_pivot_0": [
+      50,
+      "L1_0042_inertia",
+      9,
+      "++-+",
+      "+--+"
+    ],
+    "catalog_pullback_1/11_pivot_1": [
+      50,
+      "L1_0042_inertia",
+      8,
+      "+-+",
+      "+--"
+    ],
+    "catalog_pullback_1/11_pivot_2": [
+      50,
+      "L1_0042_inertia",
+      8,
+      "+-+",
+      "+--"
+    ],
+    "catalog_pullback_1/11_pivot_3": [
+      50,
+      "L1_0042_inertia",
+      8,
+      "+-+",
+      "+--"
+    ],
+    "catalog_pullback_1/11_pivot_4": [
+      50,
+      "L1_0042_inertia",
+      8,
+      "+-+",
+      "+--"
+    ],
+    "catalog_pullback_1/11_pivot_5": [
+      50,
+      "L1_0042_inertia",
+      8,
+      "+-+",
+      "+--"
+    ],
+    "catalog_pullback_1/11_pivot_6": [
+      50,
+      "L1_0042_inertia",
+      8,
+      "+-+",
+      "+--"
+    ],
+    "catalog_pullback_1/11_pivot_7": [
+      50,
+      "L1_0042_inertia",
+      9,
+      "+-++",
+      "+--+"
+    ],
+    "catalog_pullback_1/11_two_sided_edge-": [
+      50,
+      "L1_0042_inertia",
+      [
+        [
+          -17,
+          -3,
+          3,
+          17
+        ],
+        1
+      ]
+    ],
+    "catalog_pullback_1/11_two_sided_interior-": [
+      50,
+      "L1_0042_inertia",
+      [
+        [
+          -17,
+          -3,
+          6,
+          6
+        ],
+        2
+      ]
+    ],
+    "catalog_pullback_1/9_pivot_0": [
+      49,
+      "L1_0041_inertia",
+      8,
+      "+-+",
+      "+--"
+    ],
+    "catalog_pullback_1/9_pivot_1": [
+      49,
+      "L1_0041_inertia",
+      10,
+      "++--+",
+      "+---+"
+    ],
+    "catalog_pullback_1/9_pivot_2": [
+      49,
+      "L1_0041_inertia",
+      10,
+      "++--+",
+      "+---+"
+    ],
+    "catalog_pullback_1/9_pivot_3": [
+      49,
+      "L1_0041_inertia",
+      10,
+      "++--+",
+      "+---+"
+    ],
+    "catalog_pullback_1/9_pivot_4": [
+      49,
+      "L1_0041_inertia",
+      10,
+      "+-+-+",
+      "+---+"
+    ],
+    "catalog_pullback_1/9_pivot_5": [
+      49,
+      "L1_0041_inertia",
+      8,
+      "+-+",
+      "+--"
+    ],
+    "catalog_pullback_1/9_pivot_6": [
+      49,
+      "L1_0041_inertia",
+      8,
+      "+-+",
+      "+--"
+    ],
+    "catalog_pullback_1/9_pivot_7": [
+      49,
+      "L1_0041_inertia",
+      9,
+      "+-++",
+      "+--+"
+    ],
+    "catalog_raw__pivot_2": [
+      59,
+      "L1_0051_horizontal",
+      15,
+      "+------++++++++++++-----------++++++--+--",
+      "+------++++++++++++-----------+++++++---+"
+    ],
+    "catalog_raw__pivot_3": [
+      59,
+      "L1_0051_horizontal",
+      6,
+      "+-++",
+      "+--+"
+    ],
+    "catalog_raw__pivot_4": [
+      53,
+      "L1_0045_inertia",
+      8,
+      "+-+",
+      "+--"
+    ],
+    "catalog_raw__pivot_5": [
+      53,
+      "L1_0045_inertia",
+      8,
+      "+-+",
+      "+--"
+    ],
+    "catalog_raw__pivot_6": [
+      53,
+      "L1_0045_inertia",
+      8,
+      "+-+",
+      "+--"
+    ],
+    "catalog_raw__pivot_7": [
+      53,
+      "L1_0045_inertia",
+      9,
+      "+-++",
+      "+--+"
+    ],
+    "family_fixed__one_side_edge-": [
+      108,
+      "L2_0021_tilt_series",
+      [
+        [
+          -5,
+          2,
+          2
+        ],
+        1
+      ]
+    ],
+    "family_fixed__one_side_interior-": [
+      108,
+      "L2_0021_tilt_series",
+      [
+        [
+          -5,
+          2,
+          2
+        ],
+        2
+      ]
+    ],
+    "family_fixed__two_sided_edge-": [
+      129,
+      "L2_0042_tilt_series",
+      [
+        [
+          -6,
+          -6,
+          2,
+          2
+        ],
+        1
+      ]
+    ],
+    "family_fixed__two_sided_interior-": [
+      170,
+      "L2_0083_phase",
+      [
+        [
+          -8,
+          -8,
+          7,
+          7,
+          7
+        ],
+        2
+      ]
+    ],
+    "family_pullback_0_two_sided_edge-": [
+      75,
+      "L1_0067_phase",
+      [
+        [
+          -6,
+          -6,
+          -6,
+          -6,
+          -6,
+          -6,
+          -6,
+          3,
+          3,
+          3
+        ],
+        1
+      ]
+    ],
+    "pencil_family_edge_c0_-": [
+      48,
+      "L1_0040_tilt_pencil",
+      [
+        [
+          -1,
+          -1
+        ],
+        1
+      ]
+    ],
+    "pencil_family_edge_newton_failure": [
+      48,
+      "L1_0040_tilt_pencil",
+      [
+        [
+          -1,
+          -1
+        ],
+        1
+      ]
+    ],
+    "pencil_family_edge_newton_inequality_failure": [
+      48,
+      "L1_0040_tilt_pencil",
+      [
+        [
+          -3,
+          -3,
+          -3,
+          1,
+          2,
+          2
+        ],
+        1
+      ]
+    ],
+    "pencil_family_interior_c0_-": [
+      48,
+      "L1_0040_tilt_pencil",
+      [
+        [
+          -1,
+          1
+        ],
+        2
+      ]
+    ],
+    "pencil_family_interior_newton_failure": [
+      48,
+      "L1_0040_tilt_pencil",
+      [
+        [
+          -1,
+          1
+        ],
+        2
+      ]
+    ],
+    "pencil_family_interior_newton_inequality_failure": [
+      48,
+      "L1_0040_tilt_pencil",
+      [
+        [
+          -3,
+          -3,
+          -3,
+          3,
+          3,
+          3
+        ],
+        2
+      ]
+    ],
+    "pencil_stripe_edge_newton_inequality_failure": [
+      4,
+      "L0_0000_first_pencil",
+      [
+        [
+          -12,
+          4,
+          4,
+          4
+        ],
+        1
+      ]
+    ],
+    "pencil_stripe_interior_newton_inequality_failure": [
+      4,
+      "L0_0000_first_pencil",
+      [
+        [
+          -4,
+          -4,
+          -4,
+          4,
+          4,
+          4
+        ],
+        2
+      ]
+    ]
+  },
+  "kinds": {
+    "catalog": 11,
+    "control": 4,
+    "family": 114,
+    "gram": 20,
+    "spectrum": 676,
+    "stripe": 926
+  },
+  "pilot": false,
+  "pivot_trials": {
+    "catalog_pullback_-1/4_0_agree": 8,
+    "catalog_pullback_-1/4_0_differ": 10,
+    "catalog_pullback_-1/4_1_agree": 8,
+    "catalog_pullback_-1/4_1_differ": 10,
+    "catalog_pullback_-1/4_2_agree": 8,
+    "catalog_pullback_-1/4_2_differ": 10,
+    "catalog_pullback_-1/4_3_agree": 8,
+    "catalog_pullback_-1/4_3_differ": 10,
+    "catalog_pullback_-1/4_4_agree": 6,
+    "catalog_pullback_-1/4_4_differ": 11,
+    "catalog_pullback_-1/4_5_agree": 5,
+    "catalog_pullback_-1/4_5_differ": 11,
+    "catalog_pullback_-1/4_6_agree": 2,
+    "catalog_pullback_-1/4_6_differ": 12,
+    "catalog_pullback_-1/4_6_unknown": 1,
+    "catalog_pullback_-1/4_7_differ": 12,
+    "catalog_pullback_-1/4_7_unknown": 2,
+    "catalog_pullback_0_0_agree": 10,
+    "catalog_pullback_0_0_differ": 36,
+    "catalog_pullback_0_1_agree": 10,
+    "catalog_pullback_0_1_differ": 36,
+    "catalog_pullback_0_2_agree": 13,
+    "catalog_pullback_0_2_differ": 33,
+    "catalog_pullback_0_3_agree": 18,
+    "catalog_pullback_0_3_differ": 27,
+    "catalog_pullback_0_4_agree": 13,
+    "catalog_pullback_0_4_differ": 28,
+    "catalog_pullback_0_4_unknown": 1,
+    "catalog_pullback_0_5_agree": 13,
+    "catalog_pullback_0_5_differ": 24,
+    "catalog_pullback_0_5_unknown": 2,
+    "catalog_pullback_0_6_agree": 6,
+    "catalog_pullback_0_6_differ": 25,
+    "catalog_pullback_0_6_unknown": 5,
+    "catalog_pullback_0_7_differ": 25,
+    "catalog_pullback_0_7_unknown": 8,
+    "catalog_pullback_1/10_0_agree": 6,
+    "catalog_pullback_1/10_0_differ": 12,
+    "catalog_pullback_1/10_1_agree": 6,
+    "catalog_pullback_1/10_1_differ": 12,
+    "catalog_pullback_1/10_2_agree": 6,
+    "catalog_pullback_1/10_2_differ": 12,
+    "catalog_pullback_1/10_3_agree": 6,
+    "catalog_pullback_1/10_3_differ": 12,
+    "catalog_pullback_1/10_4_agree": 6,
+    "catalog_pullback_1/10_4_differ": 11,
+    "catalog_pullback_1/10_5_agree": 4,
+    "catalog_pullback_1/10_5_differ": 12,
+    "catalog_pullback_1/10_6_agree": 1,
+    "catalog_pullback_1/10_6_differ": 13,
+    "catalog_pullback_1/10_6_unknown": 1,
+    "catalog_pullback_1/10_7_differ": 12,
+    "catalog_pullback_1/10_7_unknown": 2,
+    "catalog_pullback_1/11_0_agree": 9,
+    "catalog_pullback_1/11_0_differ": 24,
+    "catalog_pullback_1/11_1_agree": 10,
+    "catalog_pullback_1/11_1_differ": 23,
+    "catalog_pullback_1/11_2_agree": 11,
+    "catalog_pullback_1/11_2_differ": 22,
+    "catalog_pullback_1/11_3_agree": 11,
+    "catalog_pullback_1/11_3_differ": 21,
+    "catalog_pullback_1/11_4_agree": 6,
+    "catalog_pullback_1/11_4_differ": 23,
+    "catalog_pullback_1/11_4_unknown": 1,
+    "catalog_pullback_1/11_5_agree": 4,
+    "catalog_pullback_1/11_5_differ": 22,
+    "catalog_pullback_1/11_5_unknown": 2,
+    "catalog_pullback_1/11_6_agree": 1,
+    "catalog_pullback_1/11_6_differ": 21,
+    "catalog_pullback_1/11_6_unknown": 4,
+    "catalog_pullback_1/11_7_differ": 18,
+    "catalog_pullback_1/11_7_unknown": 6,
+    "catalog_pullback_1/9_0_agree": 10,
+    "catalog_pullback_1/9_0_differ": 23,
+    "catalog_pullback_1/9_1_agree": 12,
+    "catalog_pullback_1/9_1_differ": 21,
+    "catalog_pullback_1/9_2_agree": 12,
+    "catalog_pullback_1/9_2_differ": 21,
+    "catalog_pullback_1/9_3_agree": 11,
+    "catalog_pullback_1/9_3_differ": 21,
+    "catalog_pullback_1/9_4_agree": 8,
+    "catalog_pullback_1/9_4_differ": 21,
+    "catalog_pullback_1/9_4_unknown": 1,
+    "catalog_pullback_1/9_5_agree": 3,
+    "catalog_pullback_1/9_5_differ": 23,
+    "catalog_pullback_1/9_5_unknown": 2,
+    "catalog_pullback_1/9_6_agree": 1,
+    "catalog_pullback_1/9_6_differ": 21,
+    "catalog_pullback_1/9_6_unknown": 4,
+    "catalog_pullback_1/9_7_differ": 18,
+    "catalog_pullback_1/9_7_unknown": 6,
+    "catalog_raw__0_agree": 33,
+    "catalog_raw__1_agree": 33,
+    "catalog_raw__2_agree": 31,
+    "catalog_raw__2_differ": 2,
+    "catalog_raw__3_agree": 24,
+    "catalog_raw__3_differ": 8,
+    "catalog_raw__4_agree": 11,
+    "catalog_raw__4_differ": 18,
+    "catalog_raw__4_unknown": 1,
+    "catalog_raw__5_agree": 4,
+    "catalog_raw__5_differ": 22,
+    "catalog_raw__5_unknown": 2,
+    "catalog_raw__6_agree": 1,
+    "catalog_raw__6_differ": 21,
+    "catalog_raw__6_unknown": 4,
+    "catalog_raw__7_differ": 18,
+    "catalog_raw__7_unknown": 6
+  },
+  "status": "budget_complete",
+  "summary": {
+    "catalog_pullback_-1/4": {
+      "one_side+": 39150,
+      "one_side-": 1511,
+      "one_side_edge+": 4082,
+      "one_side_interior+": 32357,
+      "two_sided+": 293852,
+      "two_sided-": 2526,
+      "two_sided_edge+": 24972,
+      "two_sided_interior+": 246430,
+      "zonal6_pure+": 3527
+    },
+    "catalog_pullback_0": {
+      "one_side+": 65050,
+      "one_side-": 5913,
+      "one_side_edge+": 7968,
+      "one_side_interior+": 54634,
+      "two_sided+": 474461,
+      "two_sided-": 22209,
+      "two_sided_edge+": 49783,
+      "two_sided_edge-": 1,
+      "two_sided_interior+": 396905,
+      "zonal6_pure+": 7726
+    },
+    "catalog_pullback_1/10": {
+      "one_side+": 39094,
+      "one_side-": 1567,
+      "one_side_edge+": 3673,
+      "one_side_edge-": 409,
+      "one_side_interior+": 32214,
+      "one_side_interior-": 143,
+      "two_sided+": 273432,
+      "two_sided-": 22946,
+      "two_sided_edge+": 19715,
+      "two_sided_edge-": 5257,
+      "two_sided_interior+": 236693,
+      "two_sided_interior-": 9737,
+      "zonal6_pure+": 2945,
+      "zonal6_pure-": 582
+    },
+    "catalog_pullback_1/11": {
+      "one_side+": 61654,
+      "one_side-": 2331,
+      "one_side_edge+": 6492,
+      "one_side_edge-": 601,
+      "one_side_interior+": 49265,
+      "one_side_interior-": 179,
+      "two_sided+": 458186,
+      "two_sided-": 21216,
+      "two_sided_edge+": 42952,
+      "two_sided_edge-": 4941,
+      "two_sided_interior+": 378458,
+      "two_sided_interior-": 4961,
+      "zonal6_pure+": 7067,
+      "zonal6_pure-": 254
+    },
+    "catalog_pullback_1/9": {
+      "one_side+": 63985,
+      "one_side_edge+": 7093,
+      "one_side_interior+": 49444,
+      "two_sided+": 479402,
+      "two_sided_edge+": 47893,
+      "two_sided_interior+": 383419,
+      "zonal6_pure+": 7321
+    },
+    "catalog_raw_": {
+      "one_side+": 63985,
+      "one_side_edge+": 7093,
+      "one_side_interior+": 49444,
+      "two_sided+": 479402,
+      "two_sided_edge+": 47893,
+      "two_sided_interior+": 383419,
+      "zonal6_pure+": 7321
+    },
+    "family_branch_": {
+      "one_side+": 701,
+      "one_side_edge+": 133,
+      "one_side_interior+": 389,
+      "two_sided+": 88262,
+      "two_sided_edge+": 3762,
+      "two_sided_interior+": 80622,
+      "zonal6_ellipsoid+": 607,
+      "zonal6_ellipsoid-": 5,
+      "zonal6_pure+": 365
+    },
+    "family_fixed_": {
+      "one_side+": 3762,
+      "one_side-": 53,
+      "one_side_edge+": 862,
+      "one_side_edge-": 8,
+      "one_side_interior+": 1742,
+      "one_side_interior-": 6,
+      "two_sided+": 521438,
+      "two_sided-": 902,
+      "two_sided_edge+": 33267,
+      "two_sided_edge-": 17,
+      "two_sided_interior+": 454625,
+      "two_sided_interior-": 1,
+      "zonal6_ellipsoid+": 545,
+      "zonal6_ellipsoid-": 877,
+      "zonal6_pure+": 1428
+    },
+    "family_pullback_0": {
+      "one_side+": 2549,
+      "one_side-": 946,
+      "one_side_edge+": 815,
+      "one_side_interior+": 1554,
+      "two_sided+": 450115,
+      "two_sided-": 30052,
+      "two_sided_edge+": 29835,
+      "two_sided_edge-": 1930,
+      "two_sided_interior+": 415528,
+      "zonal6_ellipsoid+": 791,
+      "zonal6_ellipsoid-": 631,
+      "zonal6_pure+": 1293
+    },
+    "family_raw_": {
+      "one_side+": 3369,
+      "one_side_edge+": 752,
+      "one_side_interior+": 1592,
+      "two_sided+": 508884,
+      "two_sided_edge+": 31646,
+      "two_sided_interior+": 444552,
+      "zonal6_ellipsoid+": 583,
+      "zonal6_ellipsoid-": 219,
+      "zonal6_pure+": 1352
+    },
+    "gram_raw_": {
+      "one_side+": 258504,
+      "one_side_edge+": 29438,
+      "one_side_interior+": 198484,
+      "two_sided+": 1065521,
+      "two_sided_edge+": 102558,
+      "two_sided_interior+": 860399,
+      "zonal6_pure+": 17560
+    },
+    "pencil_family": {
+      "-11_multi": 6947,
+      "-11_none": 59103,
+      "-11_single": 14263,
+      "-13_multi": 10443,
+      "-13_none": 45541,
+      "-13_single": 24329,
+      "-9_multi": 1,
+      "-9_none": 79706,
+      "-9_single": 606,
+      "actual_factors": 2042386,
+      "axial": 80313,
+      "axial_polynomial": 1636,
+      "bound_factors": 2798044,
+      "channels": 119358,
+      "edge_c0_+": 11951,
+      "edge_c0_-": 9364,
+      "edge_newton_failure": 16460,
+      "edge_newton_inequality_failure": 1058,
+      "edge_newton_ok": 4855,
+      "edge_not_strict_monomial": 14160,
+      "held_out": 4891411,
+      "identically_zero": 40,
+      "interior_c0_+": 37375,
+      "interior_c0_-": 36612,
+      "interior_newton_failure": 56164,
+      "interior_newton_inequality_failure": 838,
+      "interior_newton_ok": 17823,
+      "interior_not_strict_monomial": 54755,
+      "max_pole": 108,
+      "negative_multi": 10870,
+      "negative_none": 39278,
+      "negative_single": 30165,
+      "no_common_root": 16701,
+      "nonzero": 119318,
+      "zonal6": 830
+    },
+    "pencil_packet": {
+      "-11_multi": 663,
+      "-11_none": 7826,
+      "-11_single": 1693,
+      "-13_multi": 729,
+      "-13_none": 7678,
+      "-13_single": 1775,
+      "-9_none": 10182,
+      "actual_factors": 189480,
+      "axial": 10182,
+      "axial_polynomial": 1089,
+      "bound_factors": 262089,
+      "channels": 13578,
+      "edge_c0_+": 1698,
+      "edge_newton_ok": 1698,
+      "held_out": 349665,
+      "interior_c0_+": 10182,
+      "interior_newton_ok": 10182,
+      "max_pole": 238,
+      "negative_none": 10182,
+      "no_common_root": 1698,
+      "nonzero": 13578
+    },
+    "pencil_stripe": {
+      "-11_multi": 152102,
+      "-11_none": 197371,
+      "-11_single": 163380,
+      "-13_multi": 131217,
+      "-13_none": 205753,
+      "-13_single": 175883,
+      "-9_none": 512853,
+      "actual_factors": 14559759,
+      "axial": 512853,
+      "axial_polynomial": 24973,
+      "bound_factors": 17594483,
+      "channels": 722280,
+      "edge_c0_+": 91288,
+      "edge_newton_inequality_failure": 404,
+      "edge_newton_ok": 91288,
+      "held_out": 12814536,
+      "interior_c0_+": 539696,
+      "interior_newton_inequality_failure": 599,
+      "interior_newton_ok": 539696,
+      "max_pole": 3132,
+      "negative_none": 512853,
+      "no_common_root": 91145,
+      "nonzero": 722280,
+      "zonal6": 26838
+    },
+    "stripe_pullback_0": {
+      "one_side+": 31333,
+      "one_side_edge+": 1313,
+      "one_side_interior+": 28707,
+      "two_sided+": 2469495,
+      "two_sided_edge+": 116617,
+      "two_sided_interior+": 2236261,
+      "zonal6_pure+": 117930
+    },
+    "stripe_raw_": {
+      "one_side+": 31333,
+      "one_side_edge+": 1313,
+      "one_side_interior+": 28707,
+      "two_sided+": 2469495,
+      "two_sided_edge+": 116617,
+      "two_sided_interior+": 2236261,
+      "zonal6_pure+": 117930
+    }
+  },
+  "totals": {
+    "channels": 20490358,
+    "gram_searches": 98,
+    "heldout": 18055612,
+    "nodes": 1186237,
+    "rational": 855216
+  },
+  "witnesses": [
+    [
+      7,
+      11,
+      "1/9",
+      2,
+      51
+    ],
+    [
+      42,
+      12,
+      "1/9",
+      1,
+      2251
+    ],
+    [
+      42,
+      12,
+      "1/9",
+      2,
+      51
+    ],
+    [
+      42,
+      12,
+      "1/9",
+      3,
+      51
+    ],
+    [
+      42,
+      12,
+      "0",
+      2,
+      51
+    ],
+    [
+      42,
+      12,
+      "0",
+      3,
+      51
+    ],
+    [
+      42,
+      12,
+      "1/11",
+      2,
+      51
+    ],
+    [
+      42,
+      12,
+      "1/11",
+      3,
+      51
+    ],
+    [
+      47,
+      13,
+      "1/9",
+      2,
+      201
+    ],
+    [
+      47,
+      13,
+      "1/9",
+      3,
+      201
+    ],
+    [
+      47,
+      13,
+      "0",
+      2,
+      751
+    ],
+    [
+      47,
+      13,
+      "0",
+      3,
+      301
+    ],
+    [
+      47,
+      13,
+      "1/11",
+      2,
+      601
+    ],
+    [
+      47,
+      13,
+      "1/11",
+      3,
+      501
+    ],
+    [
+      66,
+      14,
+      "1/9",
+      3,
+      3351
+    ],
+    [
+      66,
+      14,
+      "1/11",
+      3,
+      7001
+    ]
+  ]
+}
